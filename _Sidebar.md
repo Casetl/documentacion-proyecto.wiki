@@ -3,12 +3,12 @@
 * [Acta de Constitución](https://uniandes.sharepoint.com/:b:/s/EquipodeestudioMISO/EVGuKUev-mZKpq5SDgDdosMBweVmRlxptmWz5SpeYs6x6Q?e=AlYJNW)
 * [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/timeline)
 * [Video de evidencias](https://uniandes.voicethread.com/myvoice/thread/23319797)
-***
+
 ## Semana 2
-* Documento del alcance
-* Hoja de trabajo
-* Estrategia de pruebas
-* Visión de arquitectura
+* [Documento del alcance](Documento-del-alcance)
+* [Hoja de trabajo](Hoja-de-trabajo)
+* [Estrategia de pruebas](Estrategia-de-pruebas)
+* [Visión de arquitectura](Visión-de-arquitectura)
 * Tablero del proyecto
 * Video de evidencias
 

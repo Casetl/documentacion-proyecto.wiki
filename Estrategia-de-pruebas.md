@@ -1,0 +1,1 @@
+# Espacio para documento estrategia de prueba

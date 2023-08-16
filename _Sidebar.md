@@ -1,0 +1,14 @@
+## Semana 1
+* [Épicas y features asociados al proyecto](https://miro.com/app/board/uXjVMu15Mm4=/?share_link_id=108410484108)
+* [Acta de Constitución](https://uniandes.sharepoint.com/:b:/s/EquipodeestudioMISO/EVGuKUev-mZKpq5SDgDdosMBweVmRlxptmWz5SpeYs6x6Q?e=AlYJNW)
+* [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/timeline)
+* [Video de evidencias](https://uniandes.voicethread.com/myvoice/thread/23319797)
+***
+## Semana 2
+* Documento del alcance
+* Hoja de trabajo
+* Estrategia de pruebas
+* Visión de arquitectura
+* Tablero del proyecto
+* Video de evidencias
+

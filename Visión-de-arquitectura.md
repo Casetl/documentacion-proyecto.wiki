@@ -54,3 +54,6 @@ ABC Jobs es una compañía dedicada a la intermediación entre empresas que requ
 | Total Horas Semana  | No. De Semanas Laboradas | Esfuerzo Estimado (h) |
 |:----------:|:----------:|:----------:|
 | 72   | 8  | 576  |
+
+
+- Se estima necesario cuatro desarrolladores. El esfuerzo para desarrollar la plataforma de gestión de talento en TI. de la empresa ABC  Jobs es de 576  horas / desarrollador equivalente a dos meses laboral.

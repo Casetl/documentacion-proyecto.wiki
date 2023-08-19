@@ -71,4 +71,5 @@ ABC Jobs es una compañía dedicada a la intermediación entre empresas que requ
 ![Componentes](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/5ea911db-52ff-4b34-a0cd-a43ef3dbd295)
   
 ## i) Modelo de despliegue.
+
 ![Despliegue](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/7ff648c4-0068-4437-8c08-42bf270d1d54)

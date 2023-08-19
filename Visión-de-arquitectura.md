@@ -65,6 +65,8 @@ ABC Jobs es una compañía dedicada a la intermediación entre empresas que requ
 
 ## g) Modelo de dominio.
 
+![ABCJobs Dominio](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/8f4cdd71-a5e7-44d7-ad29-6a1a8fe629fe)
+
 
 ## h) Modelo de componentes.
 

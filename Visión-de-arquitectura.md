@@ -57,3 +57,18 @@ ABC Jobs es una compañía dedicada a la intermediación entre empresas que requ
 
 
 - Se estima necesario cuatro desarrolladores. El esfuerzo para desarrollar la plataforma de gestión de talento en TI. de la empresa ABC  Jobs es de 576  horas / desarrollador equivalente a dos meses laboral.
+
+
+## f) Se incluye el Modelo de contexto.
+
+![Diagrama en blanco - Página 1 (1)](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/bf39f31f-88a7-4ad2-9aef-eb145effe98e)
+
+## g) Se incluye el Modelo de dominio.
+
+
+## h)  Se incluye el Modelo de componentes.
+
+![Componentes](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/5ea911db-52ff-4b34-a0cd-a43ef3dbd295)
+  
+## i) Se incluye el Modelo de despliegue.
+![Despliegue](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/7ff648c4-0068-4437-8c08-42bf270d1d54)

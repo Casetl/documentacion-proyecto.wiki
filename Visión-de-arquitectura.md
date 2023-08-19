@@ -1,1 +1,56 @@
-# Espacio para visión de arquitectura
+# VISIÓN DE ARQUITECTURA
+
+## a) Problema de negocio a resolver 
+
+ABC Jobs es una compañía dedicada a la intermediación entre empresas que requieren talento en tecnología y profesionales que deseen trabajar de forma remota, desea convertirse en uno de los proveedores de recursos más importante en Latino América mejorando sus proceso e infraestructura tecnológica. 
+
+## b) Objetivos de los stakeholders 
+
+- Convertirse en uno de los proveedores de recursos más importante en Latino América.
+- Incrementar los recursos técnicos en su base de datos en los próximos años 
+- Incrementar el número de empresas afiliadas a nivel mundial. 
+- Rediseñar por completo un sistema de gestión de talento en TI. 
+- Implementar nuevos servicios y mejorar los actuales, para ofrecer una mejor experiencia a los clientes.
+- Mejorar la infraestructura tecnológica en la cual se despliega la aplicación. 
+- Llegar a un mayor numero de clientes alrededor del mundo.
+
+## c) Riesgos 
+
+- Seguridad de la información
+- Disponibilidad del servicio
+- Generar situaciones de contienda entre los atributos de calidad a priorizar.
+- Integraciones con otros sistemas
+- Falta de escalabilidad
+- Complejidad excesiva 
+- Falta de modularidad
+- Falta de flexibilidad
+
+## d) Restricciones de negocio y tecnología
+
+- Tiempo limite para entregar operando ABC Jobs Web y Móvil de 2 meses.
+- El desarrollo del producto se debe hacer por 4 personas con conocimiento en diferentes áreas de desarrollo de software. 
+- Todo el backend y frontend del portal web deberá estar desplegados en la nube.
+- Construcción de clientes web y móvil. 
+- La Infraestructura en la nube debe ser GCP.
+- EL Backend debe ser desarrollado en Python.
+- La interfaz web debe ser desarrollada usando el Framework Angular. 
+- La arquitectura del sistema debe ser soportada en microservicios. 
+
+## e) Esfuerzo estimado para construir la aplicación
+
+| No. De Desarrolladores | No. horas/dia  x Desarrollador | Total Horas Día |
+|:----------:|:----------:|:----------:|
+| 4    | 3  | 12  |
+
+- El cronograma laboral será de 6 días por semana de Lunes a Sábado
+
+
+| No. Días x Semana | Total Horas Día | Total Horas Semana |
+|:----------:|:----------:|:----------:|
+| 6   | 12  | 72  |
+
+- El total de Semanas Laboradas será 8 
+
+| Total Horas Semana  | No. De Semanas Laboradas | Esfuerzo Estimado (h) |
+|:----------:|:----------:|:----------:|
+| 72   | 8  | 576  |

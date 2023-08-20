@@ -18,7 +18,7 @@
 
 # **Restricciones de tecnología**
 
-**Restricciones de tecnología 1**
+## **Restricciones de tecnología 1**
 
 |Descripción de la restricción|Todo el backend y frontend (portal web) deberán estar desplegados en la nube.|
 | :-: | :- |
@@ -27,7 +27,7 @@
 |Cómo considera que pueda afectar la arquitectura del sistema esta restricción|La implementación de nuestro proyecto en la nube podría resultar en costos más elevados en comparación con un despliegue manual en nuestros recursos internos de la empresa.|
 
 
-**Restriccion de tecnología 2**
+## **Restriccion de tecnología 2**
 |<p>Descripción de la restricción</p><p></p>|Se debe contar con una plataforma web y una aplicación móvil, que permita a los usuarios contar con una buena experiencia y que permita la constante participación de ellos con el sistema. |
 | :-: | :- |
 |Usuario que expresa esta restricción|Director de ABC|

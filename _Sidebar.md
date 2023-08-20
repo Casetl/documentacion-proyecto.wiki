@@ -5,6 +5,11 @@
 * [Video de evidencias](https://uniandes.voicethread.com/myvoice/thread/23319797)
 
 ## Semana 2
+* [EDT](EDT)
+* [Objetivos](Objetivos)
+* [Restricciones](Restricciones)
+* [Requisitos de calidad](Requisitos-de-calidad)
+* [Backlog de arquitectura](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog)
 * [Documento del alcance](Documento-del-alcance)
 * [Hoja de trabajo](Hoja-de-trabajo)
 * [Estrategia de pruebas](Estrategia-de-pruebas)

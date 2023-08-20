@@ -92,5 +92,5 @@
 
 
 
-# [BACKLOG DE ARQUITECTURA](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog)
+# BACKLOG DE ARQUITECTURA
 https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog

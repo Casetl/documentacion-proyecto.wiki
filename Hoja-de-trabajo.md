@@ -1,3 +1,7 @@
+Documento PDF:
+[Hoja de trabajo.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/12390718/Hoja.de.trabajo.pdf)
+
+
 # OBJETIVOS
 
 ## **Objetivo de negocio 1**

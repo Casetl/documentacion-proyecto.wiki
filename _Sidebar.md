@@ -11,5 +11,5 @@
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Visión de arquitectura](Visión-de-arquitectura)
 * [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/timeline)
-* Video de evidencias
+* Video de evidencias(https://uniandes.voicethread.com/myvoice/thread/23363198)
 

@@ -10,10 +10,17 @@ https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog?iss
 
 https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog?issueType=10024
 ## c. Se realiza la priorización de las historias según la importancia
+
+### Priorización Historias de usuario funcionales
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/310a59e3-dd84-44b4-ada6-faddce730cd6)
 
+https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog?issueType=10018
 
-https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog?issueType=10018&selectedIssue=AJ-114
+### Priorización Historias de arquitectura
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/dd033745-40d6-4614-a087-c58894582283)
+
+https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog?issueType=10024
+
 ## d. Se define la capacidad del grupo en términos de puntos de historia por semana
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/296fd0b4-4dae-43bf-ad30-c16c89e8fc56)
 

@@ -21,8 +21,8 @@ ABC Jobs es una compañía dedicada a la intermediación entre empresas que requ
 
 ## c) Riesgos 
 
-- Seguridad de la información
-- Disponibilidad del servicio
+- Seguridad de la información de las empresas afiladas y usuarios candidatos bajo ataques de ciberdelincuentes. 
+- Disponibilidad del servicio en cuanto a fallos de la infraestructura el la cual de despliega la aplicación.  
 - Generar situaciones de contienda entre los atributos de calidad a priorizar.
 - Integraciones con otros sistemas
 - Falta de escalabilidad

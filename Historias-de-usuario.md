@@ -27,4 +27,4 @@
 
 De acuerdo a nuestro análisis de velocidad, se definió una velocidad de equipo de 14 punto por semana, el documento adjunto detalla el proceso de análisis realizado: 
  
-- [Velocidad del equipo.xlsx](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/12448451/Velocidad.del.equipo.xlsx)
+[Velocidad del equipo.xlsx](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/12448451/Velocidad.del.equipo.xlsx)

@@ -18,5 +18,5 @@
 * [Historias de usuario](Historias-de-usuario)
 * [Estrategia de pruebas](Estrategia-de-pruebas-S3)
 * [Frameworks y ambientes](Frameworks-y-ambientes)
-* [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/timeline)
+* [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * Video de evidencias

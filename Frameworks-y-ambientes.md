@@ -24,8 +24,3 @@ La internacionalización es un aspecto fundamental de nuestro enfoque y Angular 
 
 - AWS: En cuanto al despliegue de nuestras aplicaciones, hemos decidido utilizar Amazon Web Services (AWS) debido a su escalabilidad y confiabilidad.
 
-En relación a las herramientas que utilizaremos para realizar pruebas en el backend, hemos seleccionado dos opciones clave: 
-
-- Pytest: Pytest es un marco de pruebas en Python que simplifica la escritura y ejecución de pruebas unitarias y de integración. Ofrece una sintaxis clara y concisa para definir casos de prueba, realizar aserciones y generar informes detallados sobre los resultados de las pruebas.
-
-- Postman: Postman es una herramienta muy útil para probar y documentar APIs. Nos permitirá enviar solicitudes HTTP a nuestro backend, probar diferentes rutas y métodos, así como validar las respuestas recibidas. También facilita la automatización de pruebas de integración y la creación de colecciones de pruebas.

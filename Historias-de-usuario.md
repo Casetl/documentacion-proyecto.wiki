@@ -8,7 +8,7 @@
 
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/df672d11-c97a-4bc6-8838-d94d9fd5f454)
 
-[Historia de arquitectura Web y Mobile](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog?issueType=10024&selectedIssue=AJ-64)
+[Historia de arquitectura](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog?issueType=10024&selectedIssue=AJ-64)
 
 ## c. Se realiza la priorización de las historias según la importancia
 

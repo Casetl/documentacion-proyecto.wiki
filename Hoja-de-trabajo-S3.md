@@ -12,7 +12,7 @@
 ###  **Requisito de calidad 2 - Escalabilidad** 
 |**ID**|EC002|**Versión**|V1|
 | :- | :-: | :- | :-: |
-|**Fuente**|**Estímulo**|**Artefacto**||
+|**Fuente**|**Estímulo**|**Artefacto**|**Ambiente**|
 |<p>Usuario Empresa</p><p></p>|Esta opcion debe permitir emparejar candidatos con las caracteristicas solicitadas por las empresas.|<p>Sistema</p><p></p>|<p>Bajo alta demanda</p><p></p>|
 |**Respuesta**|**Medida de la respuesta**|||
 |<p>Se debe generar un reporte con los candidatos acordes a la descripción solicitada por la empresa.</p><p></p>|Se debe poder procesar el 100% de las solicitudes de emparejamiento de distintas empresas de manera concurrente sin que este proceso degrade la plataforma, esto debe hacerse en menos de 1 minuto|||

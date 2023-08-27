@@ -4,13 +4,20 @@ ABC Jobs es una compañía dedicada a la intermediación entre empresas que requ
 
 ## b) Objetivos de los stakeholders 
 
-- Convertirse en uno de los proveedores de recursos más importante en Latino América.
-- Incrementar los recursos técnicos en su base de datos en los próximos años 
-- Incrementar el número de empresas afiliadas a nivel mundial. 
-- Rediseñar por completo un sistema de gestión de talento en TI. 
-- Implementar nuevos servicios y mejorar los actuales, para ofrecer una mejor experiencia a los clientes.
-- Mejorar la infraestructura tecnológica en la cual se despliega la aplicación. 
-- Llegar a un mayor numero de clientes alrededor del mundo.
+- Director de ABC
+
+1. Convertirse en uno de los proveedores de recursos más importante en Latino América.
+2. Incrementar los recursos técnicos en su base de datos en los próximos años 
+3.  Incrementar el número de empresas afiliadas a nivel mundial. 
+4. Mejorar la infraestructura tecnológica en la cual se despliega la aplicación. 
+5. Llegar a un mayor numero de clientes alrededor del mundo.
+ 
+- Directora de selección y contratación 
+
+1. Rediseñar por completo un sistema de gestión de talento en TI. 
+2. Implementar nuevos servicios y mejorar los actuales, para ofrecer una mejor experiencia a los clientes.
+3. Recibir Sugerencia sobre el Talento Ti a contratar 
+
 
 ## c) Riesgos 
 

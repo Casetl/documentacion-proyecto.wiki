@@ -13,7 +13,7 @@
 |**ID**|EC002|**Versión**|V1|
 | :- | :-: | :- | :-: |
 |**Fuente**|**Estímulo**|**Artefacto**|**Ambiente**|
-|<p>Usuario Empresa</p><p></p>|Esta opcion debe permitir emparejar candidatos con las caracteristicas solicitadas por las empresas.|<p>Sistema</p><p></p>|<p>Bajo alta demanda</p><p></p>|
+|<p>Usuario Empresa</p><p></p>|Opcion que permite emparejar candidatos con las caracteristicas solicitadas por las empresas.|<p>Sistema</p><p></p>|<p>Bajo alta demanda</p><p></p>|
 |**Respuesta**|**Medida de la respuesta**|||
 |<p>Se debe generar un reporte con los candidatos acordes a la descripción solicitada por la empresa.</p><p></p>|Se debe poder procesar el 100% de las solicitudes de emparejamiento de distintas empresas de manera concurrente sin que este proceso degrade la plataforma, esto debe hacerse en menos de 1 minuto|||
 
@@ -21,7 +21,7 @@
 |**ID**|EC003|**Versión**|V1|
 | :- | :-: | :- | :-: |
 |**Fuente**|**Estímulo**|**Artefacto**|**Ambiente**|
-|<p>Registro de empresas</p><p></p>|Se requiere que las empresas se puedan registrar en la plataforma de ABC Job's en cualquier momento y desde cualquier lugar del mundo|<p>Sistema</p><p></p>|<p>En operación normal</p><p></p>|
+|<p>Usuarios Empresa</p><p></p>|Opcion que permite registrar los datos de una empresa|<p>Sistema</p><p></p>|<p>En operación normal</p><p></p>|
 |**Respuesta**|**Medida de la respuesta**|||
 |<p>Las empresas se registrarán en el portal e indicarán información que permita determinar el tipo de empresa, las verticales de negocio a las que pertenece y su localización o localizaciones geográficas.</p><p></p>|Se debe poder procesar el 100% de las solicitudes en cualquier horario y desde cualquier localización que cuente con conexión a internet, esto debe hacerse en menos de 1 minuto|||
 
@@ -29,6 +29,6 @@
 |**ID**|EC004|**Versión**|V1|
 | :- | :-: | :- | :-: |
 |**Fuente**|**Estímulo**|**Artefacto**|**Ambiente**|
-|<p>Sistema de pruebas</p><p></p>|Es crucial que el sistema esté siempre disponible cada vez que un candidato comience su proceso de pruebas técnicas, asegurando así que su progreso y respuestas no se pierdan en ningún momento.|<p>Sistema</p><p></p>|<p>En operación normal</p><p></p>|
+|<p>Candidatos</p><p></p>|Esta opción le permite a un candidato realizar una prueba técnica.|<p>Sistema</p><p></p>|<p>En operación normal</p><p></p>|
 |**Respuesta**|**Medida de la respuesta**|||
-|<p>Los candidatos deben tener a sus disposicion en cualquier momento la prueba tecnica asignada por la empresa y con el objetivo de que sea resuelta en el tiempo dado por la compañia.</p><p></p>|Se debe poder mantener disponible la plataforma 24/7/364 debido a que las pruebas deben estar disponibles siempre.|||
+|<p>Los candidatos deben tener a sus disposicion en cualquier momento la prueba técnica asignada por la empresa y con el objetivo de que sea resuelta en el tiempo dado por la compañia.</p><p></p>|Se debe poder mantener disponible la plataforma 24/7/364 debido a que las pruebas deben estar disponibles siempre.|||

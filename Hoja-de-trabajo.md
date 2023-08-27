@@ -29,24 +29,29 @@ Documento PDF:
 
 
 
+
 # RESTRICCIONES
 
 ## **Restricciones de negocio**
 
 ### **Restriccion de negocio 1**
-|<p>Descripción de la restricción</p><p></p>|La plataforma desarrollada debe ser fácil de modificar, debido a que es muy posible que se deban adicionar constantemente tipos de pruebas para nuevas tecnologías o nuevas versiones del producto, esta modificación debe tardar máximo 1 hora.  |
+|<p>Descripción de la restricción</p><p></p>|La planeación y desarrollo de las funcionalidades mínimas del los aplicativos web y mobile deben realizarse en al menos 16 semanas|
 | :-: | :- |
-|Usuario que expresa esta restricción|Directora de selección y contratación. |
-|<p>Justificación para esta restricción</p><p></p>|Es de vital importancia crear un sistema que sea fácil de modificar y actualizar en sus componentes, debido a que esto mejoraría la velocidad en un proceso de selección de un candidato. |
-|Cómo considera que pueda afectar la arquitectura del sistema esta restricción|Debido a esta restricción es necesario pensar en un sistema que sea fácil de desplegar y que permita el incremento de código de manera constante y segura. |
+|Usuario que expresa esta restricción|Director de ABC |
+|<p>Justificación para esta restricción</p><p></p>|Es de vital importancia no exeder el plazo de 16 semanas para crear un sistema que cumpla con funcionalidades mínimas requeridas por el negocio|
+|Cómo considera que pueda afectar la arquitectura del sistema esta restricción|Debido a esta restricción es necesario realizar una buena planeación y ejecución del trabajo, además de realizar el desarrollo en frameworks que sean afines a las habilidades del equipo de trabajo.|
+
+
+
+
 
 
 ### **Restriccion de negocio 2**
-|<p>Descripción de la restricción</p><p></p>|También debe contar con una estrategia que permita adicionar o cambiar nuevos algoritmos de analítica basados en  aprendizaje de máquina e inteligencia artificial para la clasificación de candidatos.  Estos cambios no deben tomar más de 2 horas.|
+|<p>Descripción de la restricción</p><p></p>|El número de desarrolladores que intervendrán en la planeación y desarrollo de los sistemas es de 4 personas|
 | :-: | :- |
-|Usuario que expresa esta restricción|Directora de selección y contratación. |
-|<p>Justificación para esta restricción</p><p></p>|La facilidad de implementar nuevos esquemas de validación y procesamiento de datos, es una facultad que debe tener el sistema para poder llevar a cabo un proceso más limpio y acorde a lo requerido en el mercado.|
-|Cómo considera que pueda afectar la arquitectura del sistema esta restricción|La implementación de un sistema que permita actualizarse de manera constante en su estructura y que sea escalable, requiere de una definición de arquitectura que favorezca la entrega constante por medio de procesos de CI y CD.|
+|Usuario que expresa esta restricción|Director ABC. |
+|<p>Justificación para esta restricción</p><p></p>|Condición dada por el negocio. La planeación del trabajo debe ajustarse a este requerimiento.|
+|Cómo considera que pueda afectar la arquitectura del sistema esta restricción|Es importante realizar una buena planeación del trabajo, así como su programación y seguimiento. Nos basaremos en las metodologías ágiles para asegurar estos aspectos|
 
 
 ## **Restricciones de tecnología**

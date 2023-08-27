@@ -32,3 +32,9 @@ Este lenguaje es de tipado estático, ya que se puede desarrollar sobre JVM o J
 - **Postman**: Postman es una herramienta muy útil para probar y documentar APIs. Nos permitirá enviar solicitudes HTTP a nuestro backend, probar diferentes rutas y métodos, así como validar las respuestas recibidas. También facilita la automatización de pruebas de integración y la creación de colecciones de pruebas.
 
 - **Postgres**: Para el sistema de base de datos usaremos Postgres el cual es un sistema de gestión de bases de datos y de código abierto.
+
+## e. Ambientes
+Se planea trabajar con un ambiente de producción y un ambiente de desarrollo, para lo cual lo cual, se hará uso del flujo de trabajo Gitflow, que contiene una rama Main, una de Develop, unas ramas de Feature, y otras ramas para Hotfixes y Bugfixes
+
+
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/ba394454-1801-4b93-9c15-f9b1d232ab19)

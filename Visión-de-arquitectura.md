@@ -36,15 +36,18 @@ ABC Jobs desea diseñar y construir por completo un nuevo sistema de gestión qu
 
 
 ## d) Restricciones de negocio y tecnología
-
+### Restricciones negocio
 - Tiempo limite para entregar operando ABC Jobs Web y Móvil de 2 meses.
-- El desarrollo del producto se debe hacer por 4 personas con conocimiento en diferentes áreas de desarrollo de software. 
+- El desarrollo del producto se debe hacer por 4 personas con conocimiento en diferentes áreas de desarrollo de software.
 - Todo el backend y frontend del portal web deberá estar desplegados en la nube.
-- Construcción de clientes web y móvil. 
-- La Infraestructura en la nube debe ser GCP.
+
+### Restricciones tecnología
+- Todo el backend y frontend del portal web deberá estar desplegados en la nube.
+- Construcción de clientes web y móvil.
+- La Infraestructura en la nube debe ser AWS.
 - EL Backend debe ser desarrollado en Python.
-- La interfaz web debe ser desarrollada usando el Framework Angular. 
-- La arquitectura del sistema debe ser soportada en microservicios. 
+- La interfaz web debe ser desarrollada usando el Framework Angular.
+- La arquitectura del sistema debe ser soportada en microservicios.
 
 ## e) Esfuerzo estimado para construir la aplicación
 
@@ -71,7 +74,8 @@ ABC Jobs desea diseñar y construir por completo un nuevo sistema de gestión qu
 
 ## f) Modelo de contexto.
 
-![Diagrama en blanco - Página 1 (1)](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/bf39f31f-88a7-4ad2-9aef-eb145effe98e)
+![Contexto](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/e951375e-ba9a-49ab-b519-1a1a8025a801)
+
 
 ## g) Modelo de dominio.
 

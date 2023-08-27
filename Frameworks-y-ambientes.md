@@ -20,6 +20,8 @@ La internacionalización es un aspecto fundamental de nuestro enfoque y Angular 
 ## Framework para el componente móvil, alineado con test e internacionalización
 ## Se define el ambiente cloud para backend, herramientas para test
 
+- Python: Para el desarrollo del backend usaremos  Python el cual es un lenguaje de programación ampliamente utilizado en las aplicaciones web, el desarrollo de software, la ciencia de datos y el machine learning (ML), Python es eficiente y además puede ejecutarse en muchas plataformas diferentes.
+
 - Flask: Para el desarrollo del backend, hemos optado por utilizar Flask, un microframework de Python conocido por su flexibilidad y eficiencia en la creación de aplicaciones web. Flask nos brinda la capacidad de construir de manera ágil y modular, lo que nos permitirá implementar nuestras funcionalidades de manera efectiva y mantener un código limpio y estructurado.
 
 - AWS: En cuanto al despliegue de nuestras aplicaciones, hemos decidido utilizar Amazon Web Services (AWS) debido a su escalabilidad y confiabilidad.

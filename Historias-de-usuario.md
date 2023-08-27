@@ -11,3 +11,8 @@ https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog?iss
 https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog?issueType=10024
 ## c. Se realiza la priorización de las historias según la importancia
 ## d. Se define la capacidad del grupo en términos de puntos de historia por semana
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/296fd0b4-4dae-43bf-ad30-c16c89e8fc56)
+
+De acuerdo a nuestro análisis de velocidad, se definió una velocidad de equipo de 14 punto por semana, el documento adjunto detalla el proceso de análisis realizado: 
+ 
+- [Velocidad del equipo.xlsx](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/12448451/Velocidad.del.equipo.xlsx)

@@ -63,7 +63,9 @@ ABC Jobs es una compañía dedicada a la intermediación entre empresas que requ
 
 ## f) Modelo de contexto.
 
-![Diagrama en blanco - Página 1 (1)](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/bf39f31f-88a7-4ad2-9aef-eb145effe98e)
+![Contexto](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/27244fa3-8e8b-4516-b592-bd132cd5661f)
+
+
 
 ## g) Modelo de dominio.
 

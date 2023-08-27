@@ -1,7 +1,7 @@
 ## Semana 1
 * [Épicas y features asociados al proyecto](https://miro.com/app/board/uXjVMu15Mm4=/?share_link_id=108410484108)
 * [Acta de Constitución](https://uniandes.sharepoint.com/:b:/s/EquipodeestudioMISO/EVGuKUev-mZKpq5SDgDdosMBweVmRlxptmWz5SpeYs6x6Q?e=AlYJNW)
-* [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/timeline)
+* [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Video de evidencias](https://uniandes.voicethread.com/myvoice/thread/23319797)
 
 ## Semana 2
@@ -10,7 +10,7 @@
 * [Backlog de arquitectura](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog)
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Visión de arquitectura](Visión-de-arquitectura)
-* [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/timeline)
+* [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Video de evidencias](https://uniandes.voicethread.com/myvoice/thread/23363198)
 
 ## Semana 3

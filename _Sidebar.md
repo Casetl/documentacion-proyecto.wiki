@@ -17,6 +17,6 @@
 * [Hoja de trabajo escenarios de calidad](Hoja-de-trabajo-S3)
 * [Historias de usuario](Historias-de-usuario)
 * [Estrategia de pruebas](Estrategia-de-pruebas-S3)
-* [Frameworks y ambeientes](Frameworks-y-ambientes)
+* [Frameworks y ambientes](Frameworks-y-ambientes)
 * [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/timeline)
 * Video de evidencias

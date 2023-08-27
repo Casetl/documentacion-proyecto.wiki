@@ -25,18 +25,22 @@ ABC Jobs es una compañía dedicada a la intermediación entre empresas que requ
 
 ## d) Restricciones de negocio y tecnología
 
+### Restricciones negocio
 - Tiempo limite para entregar operando ABC Jobs Web y Móvil de 2 meses.
 - El desarrollo del producto se debe hacer por 4 personas con conocimiento en diferentes áreas de desarrollo de software. 
 - Todo el backend y frontend del portal web deberá estar desplegados en la nube.
+
+### Restricciones tecnología
+- Todo el backend y frontend del portal web deberá estar desplegados en la nube.
 - Construcción de clientes web y móvil. 
-- La Infraestructura en la nube debe ser GCP.
+- La Infraestructura en la nube debe ser AWS.
 - EL Backend debe ser desarrollado en Python.
 - La interfaz web debe ser desarrollada usando el Framework Angular. 
 - La arquitectura del sistema debe ser soportada en microservicios. 
 
 ## e) Esfuerzo estimado para construir la aplicación
 
-| No. De Desarrolladores | No. horas/dia  x Desarrollador | Total Horas Día |
+| No. De Desarrolladores | No. horas/día  x Desarrollador | Total Horas Día |
 |:----------:|:----------:|:----------:|
 | 4    | 3  | 12  |
 

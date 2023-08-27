@@ -28,4 +28,4 @@ La internacionalización es un aspecto fundamental de nuestro enfoque y Angular 
 
 - **Postman**: Postman es una herramienta muy útil para probar y documentar APIs. Nos permitirá enviar solicitudes HTTP a nuestro backend, probar diferentes rutas y métodos, así como validar las respuestas recibidas. También facilita la automatización de pruebas de integración y la creación de colecciones de pruebas.
 
--** Postgres**: Para el sistema de base de datos usaremos Postgres el cual es un sistema de gestión de bases de datos y de código abierto.
+- **Postgres**: Para el sistema de base de datos usaremos Postgres el cual es un sistema de gestión de bases de datos y de código abierto.

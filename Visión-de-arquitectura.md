@@ -1,6 +1,6 @@
 ## a) Problema de negocio a resolver 
 
-ABC Jobs es una compañía dedicada a la intermediación entre empresas que requieren talento en tecnología y profesionales que deseen trabajar de forma remota, desea convertirse en uno de los proveedores de recursos más importante en Latino América mejorando sus proceso e infraestructura tecnológica. 
+ABC Jobs es una compañía dedicada a la intermediación entre empresas que requieren talento en tecnología y profesionales que deseen trabajar de forma remota, desea convertirse en uno de los proveedores de recursos más importante en Latino América, sin embargo la plataforma tecnológica que posee actualmente impide que la empresa alcance los objetivos propuestos  debido a los procesos no son eficientes, por lo cual es necesario mejorarlos así como también la infraestructura en la cual se despliega la aplicación.  
 
 ## b) Objetivos de los stakeholders 
 

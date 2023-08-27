@@ -11,5 +11,21 @@ Para implementar esta estrategia de pruebas, hemos seleccionado cuidadosamente u
 - Selenium WebDriver: En el caso de las pruebas de interfaz de usuario para la plataforma web, aprovecharemos Selenium WebDriver. Esta herramienta permitirá la automatización de las interacciones en la interfaz de usuario, lo que facilitará la detección de problemas y la validación de la funcionalidad en diferentes navegadores.
 - JMeter: Para la validación de la disponibilidad del sistema en situaciones de alta carga, confiaremos en JMeter. Esta herramienta nos asistirá en la realización de pruebas de estrés, donde someteremos la plataforma a condiciones extremas para evaluar su rendimiento y capacidad de respuesta.
 ## Framework para el componente web, alineado con test e internacionalización
+
+- Angular: Hemos elegido Angular como el framework principal para el desarrollo de la interfaz web. Angular ofrece una robusta estructura de trabajo que nos permitirá crear una interfaz web moderna y receptiva. A través de su conjunto de herramientas y componentes, podremos agilizar el desarrollo y mantener altos estándares de calidad en cada etapa del proceso. Además, nos permite implementar pruebas exhaustivas para asegurarnos de que nuestra aplicación funcione de manera confiable en diversas situaciones.
+
+La internacionalización es un aspecto fundamental de nuestro enfoque y Angular nos brinda amplias capacidades para lograrlo. Podremos adaptar nuestra interfaz a diferentes idiomas y regiones, garantizando que los usuarios de todo el mundo tengan una experiencia fluida y relevante.
+
+
 ## Framework para el componente móvil, alineado con test e internacionalización
 ## Se define el ambiente cloud para backend, herramientas para test
+
+- Flask: Para el desarrollo del backend, hemos optado por utilizar Flask, un microframework de Python conocido por su flexibilidad y eficiencia en la creación de aplicaciones web. Flask nos brinda la capacidad de construir de manera ágil y modular, lo que nos permitirá implementar nuestras funcionalidades de manera efectiva y mantener un código limpio y estructurado.
+
+- AWS: En cuanto al despliegue de nuestras aplicaciones, hemos decidido utilizar Amazon Web Services (AWS) debido a su escalabilidad y confiabilidad.
+
+En relación a las herramientas que utilizaremos para realizar pruebas en el backend, hemos seleccionado dos opciones clave: 
+
+- Pytest: Pytest es un marco de pruebas en Python que simplifica la escritura y ejecución de pruebas unitarias y de integración. Ofrece una sintaxis clara y concisa para definir casos de prueba, realizar aserciones y generar informes detallados sobre los resultados de las pruebas.
+
+- Postman: Postman es una herramienta muy útil para probar y documentar APIs. Nos permitirá enviar solicitudes HTTP a nuestro backend, probar diferentes rutas y métodos, así como validar las respuestas recibidas. También facilita la automatización de pruebas de integración y la creación de colecciones de pruebas.

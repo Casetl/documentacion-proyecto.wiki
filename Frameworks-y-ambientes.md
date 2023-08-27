@@ -24,7 +24,7 @@ La internacionalización es un aspecto fundamental de nuestro enfoque y Angular 
 
 - **Flask**: Para el desarrollo del backend, hemos optado por utilizar Flask, un microframework de Python conocido por su flexibilidad y eficiencia en la creación de aplicaciones web. Flask nos brinda la capacidad de construir de manera ágil y modular, lo que nos permitirá implementar nuestras funcionalidades de manera efectiva y mantener un código limpio y estructurado.
 
--** AWS:** En cuanto al despliegue de nuestras aplicaciones, hemos decidido utilizar Amazon Web Services (AWS) debido a su escalabilidad y confiabilidad.
+- **AWS:** En cuanto al despliegue de nuestras aplicaciones, hemos decidido utilizar Amazon Web Services (AWS) debido a su escalabilidad y confiabilidad.
 
 - **Postman**: Postman es una herramienta muy útil para probar y documentar APIs. Nos permitirá enviar solicitudes HTTP a nuestro backend, probar diferentes rutas y métodos, así como validar las respuestas recibidas. También facilita la automatización de pruebas de integración y la creación de colecciones de pruebas.
 

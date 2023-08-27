@@ -1,5 +1,3 @@
-# VISIÓN DE ARQUITECTURA
-
 ## a) Problema de negocio a resolver 
 
 ABC Jobs es una compañía dedicada a la intermediación entre empresas que requieren talento en tecnología y profesionales que deseen trabajar de forma remota, desea convertirse en uno de los proveedores de recursos más importante en Latino América mejorando sus proceso e infraestructura tecnológica. 

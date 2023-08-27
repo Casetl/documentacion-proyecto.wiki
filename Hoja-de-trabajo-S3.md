@@ -31,7 +31,7 @@
 |**Fuente**|**Estímulo**|**Artefacto**|**Ambiente**|
 |<p>Candidatos</p><p></p>|Esta opción le permite a un candidato realizar una prueba técnica.|<p>Sistema</p><p></p>|<p>En operación normal</p><p></p>|
 |**Respuesta**|**Medida de la respuesta**|||
-|<p>Los candidatos deben tener a sus disposicion en cualquier momento la prueba técnica asignada por la empresa y con el objetivo de que sea resuelta en el tiempo dado por la compañia.</p><p></p>|Se debe poder mantener disponible la plataforma 24/7/364 debido a que las pruebas deben estar disponibles siempre en un 99.9% de las veces.|||
+|<p>Los candidatos deben tener a sus disposicion en cualquier momento la prueba técnica asignada por la empresa y con el objetivo de que sea resuelta en el tiempo dado por la compañia.</p><p></p>|Se debe poder mantener disponible la plataforma el 99.9% de las veces debido a que las pruebas deben estar disponibles lo mas posible|||
 
 
 ###  **Requisito de calidad 5 - Confidencialidad** 

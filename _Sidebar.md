@@ -20,3 +20,9 @@
 * [Frameworks y ambientes](Frameworks-y-ambientes)
 * [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Video de evidencias](https://uniandes.voicethread.com/share/23511010/)
+
+## Semana 4
+* [Hoja de trabajo modelos](Hoja-de-trabajo-S4)
+* [Refinamiento estrategia de pruebas](Estrategia-de-pruebas-S4)
+* [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
+* Video de evidencias

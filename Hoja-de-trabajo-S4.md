@@ -24,6 +24,8 @@ Al elegir el framework Web Angular para el desarrollo de la interfaz web trabaja
 
 ![3](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/8bc54d4c-75f9-44cc-8720-742a82896c50)
 
+La interacción con otros sistemas es  fundamental para el éxito y la eficacia de ABC Jobs al enriquecer la funcionalidad, asegurar el cumplimiento de regulaciones, mejorar la calidad de los servicios y facilitar la expansión global.  Estas interacciones buscan  aprovechar recursos y datos disponibles en otros sistemas para lograr los objetivos del negocio de manera más efectiva.
+
 ![4](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/43f4aa26-fa8f-4613-80b9-d8d1597ce51c)
 
 Se hará uso de colas de mensajes con el fin de priorizar los atributos de calidad de la siguiente forma: 

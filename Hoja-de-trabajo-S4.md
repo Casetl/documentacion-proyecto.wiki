@@ -21,6 +21,8 @@ Al elegir el framework Web Angular para el desarrollo de la interfaz web trabaja
 1. Separación de Responsabilidades: El patrón MVVM promueve una clara separación de responsabilidades en la aplicación, lo que facilita la gestión y el mantenimiento del código. Esto es beneficioso para un sistema complejo como el que se propone, ya que permite dividir la lógica de la interfaz de usuario (UI) de la lógica de negocio y el acceso a los datos.
 2. Mantenibilidad: La estructura de MVVM facilita la mantenibilidad del sistema a medida que crece y evoluciona. Los componentes son independientes y se pueden agregar o modificar sin afectar otras partes de la aplicación, siempre que la interfaz (contrato) entre el ViewModel y la vista se mantenga.
 
+Así mismo se usará la táctica de autoscaling, lo que significa que cada microservicio puede escalar de forma independiente según la demanda. Esto es fundamental para mantener un alto rendimiento y disponibilidad en momentos de carga pico, ya que solo los microservicios que lo necesiten se escalan, reduciendo el desperdicio de recursos.
+
 
 ![3](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/8bc54d4c-75f9-44cc-8720-742a82896c50)
 

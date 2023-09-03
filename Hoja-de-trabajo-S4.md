@@ -40,7 +40,7 @@ Tanto para la  construcción de la  interfaz web como móvil de la aplicación s
 2. Mantenibilidad: La estructura de MVVM facilita la mantenibilidad del sistema a medida que crece y evoluciona. Los componentes son independientes y se pueden agregar o modificar sin afectar otras partes de la aplicación, siempre que la interfaz (contrato) entre el ViewModel y la vista se mantenga.
 
 
-
+Por otro lado, las interfaces web y móviles se conectarán a los microservicios a través de un Orquestador de Microservicios. El uso de un orquestador permite escalar de manera más eficiente los microservicios individuales según la demanda específica de cada uno, lo que beneficia la escalabilidad del sistema. Además, el orquestador puede gestionar transacciones distribuidas y garantizar la integridad de los datos. Esto significa que el orquestador puede coordinar las operaciones y, en caso de error, revertirlas o manejar excepciones de manera adecuada para evitar inconsistencias en los datos. También puede supervisar el flujo de datos entre los microservicios y aplicar validaciones de integridad.
 
 
 ![3](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/8bc54d4c-75f9-44cc-8720-742a82896c50)

@@ -33,9 +33,6 @@ Al elegir el framework Web Angular para el desarrollo de la interfaz web trabaja
 1. Separación de Responsabilidades: El patrón MVVM promueve una clara separación de responsabilidades en la aplicación, lo que facilita la gestión y el mantenimiento del código. Esto es beneficioso para un sistema complejo como el que se propone, ya que permite dividir la lógica de la interfaz de usuario (UI) de la lógica de negocio y el acceso a los datos.
 2. Mantenibilidad: La estructura de MVVM facilita la mantenibilidad del sistema a medida que crece y evoluciona. Los componentes son independientes y se pueden agregar o modificar sin afectar otras partes de la aplicación, siempre que la interfaz (contrato) entre el ViewModel y la vista se mantenga.
 
-Así mismo se usará la táctica de autoscaling, lo que significa que cada microservicio puede escalar de forma independiente según la demanda. Esto es fundamental para mantener un alto rendimiento y disponibilidad en momentos de carga pico, ya que solo los microservicios que lo necesiten se escalan, reduciendo el desperdicio de recursos.
-
-
 ![3](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/8bc54d4c-75f9-44cc-8720-742a82896c50)
 
 La interacción con otros sistemas es  fundamental para el éxito y la eficacia de ABC Jobs al enriquecer la funcionalidad, asegurar el cumplimiento de regulaciones, mejorar la calidad de los servicios y facilitar la expansión global.  Estas interacciones buscan  aprovechar recursos y datos disponibles en otros sistemas para lograr los objetivos del negocio de manera más efectiva.
@@ -51,3 +48,5 @@ Se hará uso de colas de mensajes con el fin de priorizar los atributos de calid
 ![5](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/88a4fb5e-15ad-4d57-8184-56cf12d08938)
 
 Los microservicios tienen su propia base de datos o almacén de datos, lo que garantiza la integridad de la información. Cada microservicio es responsable de sus propios datos, lo que facilita el control y la garantía de la integridad de los mismos.
+
+Así mismo se usará la táctica de autoscaling, lo que significa que cada microservicio puede escalar de forma independiente según la demanda. Esto es fundamental para mantener un alto rendimiento y disponibilidad en momentos de carga pico, ya que solo los microservicios que lo necesiten se escalan, reduciendo el desperdicio de recursos.

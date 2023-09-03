@@ -20,6 +20,7 @@ A continuación se presentan las principales vistas de la arquitectura propuesta
 
 
 ## Vista de Información - Vista de Clases
+![ABCJobs Información - Datos](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/50a07711-af39-4204-9719-5a3abe5143e7)
 
 # b) Diseño detallado de Arquitectura 
 

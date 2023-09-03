@@ -26,16 +26,21 @@ A continuación se presentan las principales vistas de la arquitectura propuesta
 
 En la arquitectura del sistema ABC Jobs se opto por el uso del Estilo de Arquitectura basado en microservicios, el uso de este estilo es apropiado y respalda los atributos de calidad elegidos escalabilidad, integridad de la información y disponibilidad en el sistema, a continuación se detalla el diseño de arquitectura y se razona sobre el uso de las diferentes tácticas y patrones elegidos. 
 
+* WEB
 
 ![1 frontend](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/8781772f-381e-46c7-a0e1-e6ae5c62c123)
 
-Al elegir el framework Web Angular para el desarrollo de la interfaz web trabajamos bajo  el patrón de arquitectura MVVM (Model-View-ViewModel), que ofrece varios beneficios para el sistema tales como: 
+* MOVIL
+
+![2](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/04587e7a-c2f3-4aea-a855-677aa56d58ed)
+
+Tanto para la  construcción de la  interfaz web como móvil de la aplicación se usará el patrón el patrón de arquitectura MVVM (Model-View-ViewModel), que ofrece varios beneficios para el sistema tales como: 
 
 1. Separación de Responsabilidades: El patrón MVVM promueve una clara separación de responsabilidades en la aplicación, lo que facilita la gestión y el mantenimiento del código. Esto es beneficioso para un sistema complejo como el que se propone, ya que permite dividir la lógica de la interfaz de usuario (UI) de la lógica de negocio y el acceso a los datos.
 2. Mantenibilidad: La estructura de MVVM facilita la mantenibilidad del sistema a medida que crece y evoluciona. Los componentes son independientes y se pueden agregar o modificar sin afectar otras partes de la aplicación, siempre que la interfaz (contrato) entre el ViewModel y la vista se mantenga.
 
 
-![2](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/04587e7a-c2f3-4aea-a855-677aa56d58ed)
+
 
 
 ![3](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/8bc54d4c-75f9-44cc-8720-742a82896c50)

@@ -34,6 +34,10 @@ Al elegir el framework Web Angular para el desarrollo de la interfaz web trabaja
 1. Separación de Responsabilidades: El patrón MVVM promueve una clara separación de responsabilidades en la aplicación, lo que facilita la gestión y el mantenimiento del código. Esto es beneficioso para un sistema complejo como el que se propone, ya que permite dividir la lógica de la interfaz de usuario (UI) de la lógica de negocio y el acceso a los datos.
 2. Mantenibilidad: La estructura de MVVM facilita la mantenibilidad del sistema a medida que crece y evoluciona. Los componentes son independientes y se pueden agregar o modificar sin afectar otras partes de la aplicación, siempre que la interfaz (contrato) entre el ViewModel y la vista se mantenga.
 
+
+![2](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/04587e7a-c2f3-4aea-a855-677aa56d58ed)
+
+
 ![3](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/8bc54d4c-75f9-44cc-8720-742a82896c50)
 
 La interacción con otros sistemas es  fundamental para el éxito y la eficacia de ABC Jobs al enriquecer la funcionalidad, asegurar el cumplimiento de regulaciones, mejorar la calidad de los servicios y facilitar la expansión global.  Estas interacciones buscan  aprovechar recursos y datos disponibles en otros sistemas para lograr los objetivos del negocio de manera más efectiva.

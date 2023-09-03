@@ -1,4 +1,16 @@
 # a) Modelos de Arquitectura
+
+Al buscar priorizar los atributos de calidad de escalabilidad, integridad de la información y disponibilidad en el sistema ABC Jobs, resulta fundamental diseñar una arquitectura efectiva que cumpla con los requisitos del sistema propuesto. En este sentido, el uso del estilo de arquitectura basado en microservicios se presenta como una elección clave:
+
+* Escalabilidad: Los microservicios ofrecen la ventaja de permitir el escalado independiente de los componentes del sistema. Esto significa que, en caso de una demanda elevada en un área particular, como "Candidatos" o "Empresas", es posible asignar recursos adicionales a ese microservicio específico sin que ello afecte a los demás. Esta característica favorece la escalabilidad horizontal del sistema.
+
+* Integridad de la Información: Los microservicios se constituyen como unidades independientes con la capacidad de tener su propia base de datos. Esta particularidad contribuye significativamente a mantener la integridad de la información, ya que aísla los datos relacionados con cada microservicio, reduciendo así la probabilidad de corrupción de datos debido a fallos en algún componente del sistema.
+
+* Disponibilidad: La flexibilidad de los microservicios permite su despliegue en múltiples instancias o nodos. Esto se traduce en un aumento sustancial de la disponibilidad del sistema, ya que, en caso de fallo de un microservicio, las otras instancias pueden continuar brindando servicios de manera ininterrumpida. Esta capacidad de recuperación reduce significativamente el tiempo de inactividad del sistema.
+
+A continuación se presentan las principales vistas de la arquitectura propuesta para el Sistema ABC Jobs: 
+
+
 ## Vista Funcional - Modelo de Componentes 
 ![Componentes](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/76d1a742-66ff-47be-9906-58e5c66ec9af)
 
@@ -11,7 +23,7 @@
 
 # b) Diseño detallado de Arquitectura 
 
-En la arquitectura del sistema ABC Jobs se opto por el uso del Estilo de Arquitectura basado en microservicios, el uso de este estilo es apropiado y respalda los atributos de calidad elegidos escalabilidad, integridad de la información y disponibilidad en el sistema, a continuación se detalla el diseño de arquitectura y se razona sobre el uso de las diferentes taciticas y patrones elegidos. 
+En la arquitectura del sistema ABC Jobs se opto por el uso del Estilo de Arquitectura basado en microservicios, el uso de este estilo es apropiado y respalda los atributos de calidad elegidos escalabilidad, integridad de la información y disponibilidad en el sistema, a continuación se detalla el diseño de arquitectura y se razona sobre el uso de las diferentes tácticas y patrones elegidos. 
 
 
 ![1 frontend](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/8781772f-381e-46c7-a0e1-e6ae5c62c123)

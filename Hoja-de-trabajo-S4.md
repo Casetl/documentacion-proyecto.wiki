@@ -60,3 +60,9 @@ Se hará uso de colas de mensajes con el fin de priorizar los atributos de calid
 Los microservicios tienen su propia base de datos o almacén de datos, lo que garantiza la integridad de la información. Cada microservicio es responsable de sus propios datos, lo que facilita el control y la garantía de la integridad de los mismos.
 
 Así mismo se usará la táctica de autoscaling, lo que significa que cada microservicio puede escalar de forma independiente según la demanda. Esto es fundamental para mantener un alto rendimiento y disponibilidad en momentos de carga pico, ya que solo los microservicios que lo necesiten se escalan, reduciendo el desperdicio de recursos.
+
+# c) Experimentos
+
+En el documento que sigue, se describen los dos experimentos que se llevarán a cabo para verificar el cumplimiento de los requisitos de calidad relacionados con la escalabilidad e integridad.
+
+[Experimentos](https://uniandes.sharepoint.com/:p:/s/EquipodeestudioMISO/EWkxXQSkjqBNhaKjpOy5LiMBD-9zou5Q4jgMKiewiXHNvg?e=nDZCg9)

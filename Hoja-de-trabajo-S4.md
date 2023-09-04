@@ -63,6 +63,6 @@ Así mismo se usará la táctica de autoscaling, lo que significa que cada micro
 
 # c) Experimentos
 
-En el documento que sigue, se describen los dos experimentos que se llevarán a cabo para verificar el cumplimiento de los requisitos de calidad relacionados con la escalabilidad e integridad.
+En el siguiente documento, se describen los dos experimentos que se llevarán a cabo para verificar el cumplimiento de los requisitos de calidad relacionados con la escalabilidad e integridad.
 
 [Experimentos](https://uniandes.sharepoint.com/:p:/s/EquipodeestudioMISO/EWkxXQSkjqBNhaKjpOy5LiMBD-9zou5Q4jgMKiewiXHNvg?e=nDZCg9)

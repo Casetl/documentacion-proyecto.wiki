@@ -30,3 +30,4 @@
 ## Semana 5
 
 * [Documento de Arquitectura Refinado](Documento-de-arquitectura-refinado-y-detallado)
+* [Diseño final de los experimentos](Diseño-final-de-los-experimentos)

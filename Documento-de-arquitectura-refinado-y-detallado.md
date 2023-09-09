@@ -19,6 +19,11 @@ Sin embargo, es importante destacar que el componente de "Emparejamiento" no con
 Finalmente, los componentes "Administrativo" y "Proyectos" mantendrán una comunicación síncrona, lo que indica que interactuarán directamente con el orquestador  para gestionar la administración de proyectos y otros aspectos relacionados. Al igual que los otros componentes, tanto "Administrativo" como "Proyectos" contarán con sus propias bases de datos dedicadas para garantizar la separación de datos y permitir un control eficiente de la información específica de cada uno de ellos.
 
 Esta arquitectura de comunicación y bases de datos  permite a ABC Jobs funcionar de manera eficiente, escalable y segura, cumpliendo con los atributos de calidad priorizados, como la escalabilidad, la integridad de la información y la disponibilidad del sistema. Además, la comunicación asincrónica y síncrona se utiliza estratégicamente según las necesidades de cada componente para optimizar el rendimiento y la eficacia general del sistema.
+
+
+![front](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/ef9904bc-5492-4338-9135-bef060cadd52)
+
+
  
 ## Conectores con responsabilidades definidas
 

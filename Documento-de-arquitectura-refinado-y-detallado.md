@@ -35,15 +35,15 @@ Al momento de priorizar los Atributos de Calidad (ASRs) de  **Escalabilidad** e 
 
 ## Tácticas de Arquitectura para de ABC Jobs:
 
-# Replicación de Datos: La replicación de datos se utiliza para abordar la disponibilidad y la integridad de datos. Al replicar información crítica en múltiples nodos geográficamente distribuidos, se garantiza que los datos estén disponibles incluso en caso de fallos y se mejora la integridad de la información.
+1. Replicación de Datos: La replicación de datos se utiliza para abordar la disponibilidad y la integridad de datos. Al replicar información crítica en múltiples nodos geográficamente distribuidos, se garantiza que los datos estén disponibles incluso en caso de fallos y se mejora la integridad de la información.
 
-# Balanceador de Cargas: El uso de un balanceador de cargas es una táctica que contribuye a la escalabilidad y la distribución equitativa de la carga de trabajo. El balanceador dirige las solicitudes entrantes a los nodos disponibles de manera uniforme, lo que mejora el rendimiento y la escalabilidad del sistema.
+2. Balanceador de Cargas: El uso de un balanceador de cargas es una táctica que contribuye a la escalabilidad y la distribución equitativa de la carga de trabajo. El balanceador dirige las solicitudes entrantes a los nodos disponibles de manera uniforme, lo que mejora el rendimiento y la escalabilidad del sistema.
 
-# Comunicación Asincrónica con Colas de Mensajes: La comunicación asincrónica a través de colas de mensajes se utiliza para mejorar la tolerancia a fallos y la disponibilidad. Permite que los microservicios gestionen las solicitudes y los resultados de pruebas técnicas de manera eficiente, evitando bloqueos y reduciendo la latencia.
+3. Comunicación Asincrónica con Colas de Mensajes: La comunicación asincrónica a través de colas de mensajes se utiliza para mejorar la tolerancia a fallos y la disponibilidad. Permite que los microservicios gestionen las solicitudes y los resultados de pruebas técnicas de manera eficiente, evitando bloqueos y reduciendo la latencia.
 
 
 ## Patrones de Arquitectura en la Propuesta de ABC Jobs:
 
-# Distribución Geográfica: La distribución geográfica de los nodos y microservicios permite que los usuarios de todo el mundo accedan a los servicios de manera eficiente y mejora la disponibilidad y la latencia.
+1. Distribución Geográfica: La distribución geográfica de los nodos y microservicios permite que los usuarios de todo el mundo accedan a los servicios de manera eficiente y mejora la disponibilidad y la latencia.
 
-# Modelo-Vista-Controlador (MVC): Tanto las vistas web y móvil dentro de la arquitectura utilizan este patrón lo que permite separar la lógica de presentación de la lógica de negocio.
+2. Modelo-Vista-Controlador (MVC): Tanto las vistas web y móvil dentro de la arquitectura utilizan este patrón lo que permite separar la lógica de presentación de la lógica de negocio.

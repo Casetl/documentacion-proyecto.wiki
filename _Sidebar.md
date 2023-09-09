@@ -29,4 +29,4 @@
 
 ## Semana 5
 
-
+* [Documento de Arquitectura Refinado](Documento-de-arquitectura-refinado-y-detallado)

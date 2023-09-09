@@ -1,7 +1,25 @@
 # a) Vista Funcional
 
 
+![Componentes](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/d10f459c-c5da-45f7-a3a9-0924e7418399)
 
+## Detalles y Flujos de Control
+
+
+![Detalles](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/cbd08652-8122-4e98-8de3-dfbed78ac0c8)
+
+Como se puede observar en la imagen de los detalles de los componentes, ABC Jobs ha sido diseñado siguiendo una arquitectura de microservicios que permite un alto grado de modularidad y escalabilidad. En esta arquitectura, existen diferentes tipos de comunicaciones entre los componentes que desempeñan un papel crucial en la funcionalidad del sistema.
+
+La comunicación entre el sistema ABC Jobs y los servicios externos se realizará a través de APIs HTTP, lo que garantiza una interacción eficiente y estandarizada con otras aplicaciones y sistemas. Esto permite que ABC Jobs se integre fácilmente con diversas fuentes de datos y servicios externos.
+
+Por otro lado, los componentes "Candidatos," "Empresas" y "Evaluaciones" se comunicarán de manera asincrónica mediante el uso de colas de mensajes. Cada uno de estos componentes o microservicios tendrá su propia base de datos independiente para gestionar y almacenar datos relacionados con sus responsabilidades específicas. Esta arquitectura de bases de datos independientes contribuye a la escalabilidad y aislamiento de datos, lo que es esencial para garantizar la integridad de la información y la capacidad de escalar cada componente de manera independiente.
+
+Sin embargo, es importante destacar que el componente de "Emparejamiento" no contará con una base de datos propia, por tanto este microservicio  depende de la información almacenada en los demás componentes  que recibe a través del Orquestador por medio  de una cola de mensajes para realizar sus funciones de emparejamiento de candidatos con proyectos.
+
+Finalmente, los componentes "Administrativo" y "Proyectos" mantendrán una comunicación síncrona, lo que indica que interactuarán directamente con el orquestador  para gestionar la administración de proyectos y otros aspectos relacionados. Al igual que los otros componentes, tanto "Administrativo" como "Proyectos" contarán con sus propias bases de datos dedicadas para garantizar la separación de datos y permitir un control eficiente de la información específica de cada uno de ellos.
+
+Esta arquitectura de comunicación y bases de datos  permite a ABC Jobs funcionar de manera eficiente, escalable y segura, cumpliendo con los atributos de calidad priorizados, como la escalabilidad, la integridad de la información y la disponibilidad del sistema. Además, la comunicación asincrónica y síncrona se utiliza estratégicamente según las necesidades de cada componente para optimizar el rendimiento y la eficacia general del sistema.
+ 
 ## Conectores con responsabilidades definidas
 
 En la arquitectura para el sistema ABC Jobs, los conectores desempeñan un papel fundamental para permitir la comunicación y la interacción entre los diversos componentes y servicios del sistema, a continuación se describen las clase de conectores involucrados en la arquitectura propuesta: 

@@ -2,9 +2,45 @@
 
 
 
+## Conectores con responsabilidades definidas
+
+En la arquitectura para el sistema ABC Jobs, los conectores desempeñan un papel fundamental para permitir la comunicación y la interacción entre los diversos componentes y servicios del sistema, a continuación se describen las clase de conectores involucrados en la arquitectura propuesta: 
+
+1. APIs de Microservicios: Cada microservicio (administrativo, proyectos, candidatos, empresas, evaluaciones, emparejamiento) debe exponer una API que permita a otros componentes interactuar con ellos. Estas APIs son esenciales para acceder a las funcionalidades y datos de cada microservicio.
+2. API de Orquestación: El microservicio de orquestación actúa como un punto de entrada principal para la interacción con otros microservicios. Utiliza APIs para comunicarse y coordinar las operaciones entre los microservicios individuales.
+3. APIs de Integración Externa: Para la comunicación con sistemas externos, como Capacitaciones, el sistema utiliza APIs para intercambiar datos y gestionar proyectos, perfiles de empleados, etc.
+4. Colas de Mensajes entre el Orquestador y los demás Microservicios: El microservicio de orquestación utiliza colas de mensajes para enviar solicitudes a los microservicios individuales y recibir respuestas. Esto garantiza una comunicación confiable y permite el control de flujo entre los servicios.
+5. Balanceador de Carga para Microservicios: asegura la distribución adecuada de las solicitudes entre las instancias de microservicios en diferentes ubicaciones geográficas.
+6. Angular (Interfaz Web): Angular es un framework de desarrollo web que utiliza conectores internos para interactuar con las API de los microservicios. Los conectores en el código de Angular facilitan la comunicación y presentación de datos desde los microservicios a través de la interfaz de usuario.
+7. Conectores de Bases de Datos: Los microservicios y otros componentes necesitan de conectores para acceder a las bases de datos que almacenan información sobre candidatos, proyectos, empresas y otras entidades relacionadas.
+
 
 # b) Vista de despliegue
+
+
+
 # c) Vista de Información
+
+
+## Estrategia de Replicación
+Con esta estrategia se busca los siguientes objetivos: 
+1. Garantizar la alta disponibilidad, rendimiento y escalabilidad del sistema.
+2. Proporcionar redundancia de datos para mitigar posibles fallos.
+3. Distribuir de manera equitativa las solicitudes entrantes entre múltiples nodos del sistema.
+
+Para el alcance de los objetivos anteriormente propuestos se consideraran los siguiente puntos dentro de la estrategia de replicación:  
+
+1. Los datos que incluyen información personal, técnica y de evaluaciones, se replican en múltiples nodos geográficamente distribuidos.
+2. Se implementa una estrategia de replicación activa-activa para los datos, lo que permite que todos los nodos respondan tanto a solicitudes de lectura como de escritura.
+3. El balanceador de cargas se configura para distribuir de manera equitativa las solicitudes entrantes entre los nodos replicados, mejorando así el rendimiento y la disponibilidad de los datos.
+4. Se utiliza información de salud del nodo para tomar decisiones de enrutamiento inteligentes y garantizar una distribución equitativa de la carga de trabajo.
+5. Para reducir la latencia y mejorar el rendimiento, el balanceador de cargas utiliza el enrutamiento geográfico para dirigir a los usuarios a los nodos más cercanos a su ubicación geográfica. Esto garantiza que los usuarios tengan acceso a los datos y servicios de manera rápida y eficiente.
+
+
+
+
+
+
 # d) Patrones de diseño 
 
 ## Estilo de Arquitectura: Microservicios 

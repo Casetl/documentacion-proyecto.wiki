@@ -23,7 +23,7 @@ Esta arquitectura de comunicación y bases de datos  permite a ABC Jobs funciona
 
 ![front](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/ef9904bc-5492-4338-9135-bef060cadd52)
 
-
+Tanto el componente web como la aplicación móvil de ABC Jobs se comunicarán de manera eficiente a través de APIs con el orquestador, que actuará como el punto de entrada central al sistema. Esta arquitectura basada en APIs permitirá que los usuarios interactúen de manera efectiva con la plataforma desde múltiples dispositivos y plataformas.
  
 ## Conectores con responsabilidades definidas
 

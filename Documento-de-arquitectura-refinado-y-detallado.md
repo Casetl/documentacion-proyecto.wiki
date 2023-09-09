@@ -33,7 +33,7 @@ Al momento de priorizar los Atributos de Calidad (ASRs) de  **Escalabilidad** e 
 3. La distribución geográfica de los nodos y la replicación de datos también contribuyen a la disponibilidad global, permitiendo que los usuarios de todo el mundo accedan a datos y servicios sin interrupciones significativas.
 
 
-## Tácticas de Arquitectura para de ABC Jobs:
+## Tácticas de Arquitectura para ABC Jobs:
 
 1. Replicación de Datos: La replicación de datos se utiliza para abordar la disponibilidad y la integridad de datos. Al replicar información crítica en múltiples nodos geográficamente distribuidos, se garantiza que los datos estén disponibles incluso en caso de fallos y se mejora la integridad de la información.
 
@@ -42,7 +42,7 @@ Al momento de priorizar los Atributos de Calidad (ASRs) de  **Escalabilidad** e 
 3. Comunicación Asincrónica con Colas de Mensajes: La comunicación asincrónica a través de colas de mensajes se utiliza para mejorar la tolerancia a fallos y la disponibilidad. Permite que los microservicios gestionen las solicitudes y los resultados de pruebas técnicas de manera eficiente, evitando bloqueos y reduciendo la latencia.
 
 
-## Patrones de Arquitectura en la Propuesta de ABC Jobs:
+## Patrones de Arquitectura para ABC Jobs:
 
 1. Distribución Geográfica: La distribución geográfica de los nodos y microservicios permite que los usuarios de todo el mundo accedan a los servicios de manera eficiente y mejora la disponibilidad y la latencia.
 

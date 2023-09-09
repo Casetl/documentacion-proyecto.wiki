@@ -47,3 +47,5 @@ Al momento de priorizar los Atributos de Calidad (ASRs) de  **Escalabilidad** e 
 1. Distribución Geográfica: La distribución geográfica de los nodos y microservicios permite que los usuarios de todo el mundo accedan a los servicios de manera eficiente y mejora la disponibilidad y la latencia.
 
 2. Modelo-Vista-Vista-Modelo (MVVM): Tanto las vistas web y móvil dentro de la arquitectura utilizan este patrón lo que permite separar la lógica de presentación de la lógica de negocio, además la estructura de MVVM facilita la mantenibilidad del sistema a medida que crece y evoluciona. Los componentes son independientes y se pueden agregar o modificar sin afectar otras partes de la aplicación.
+
+3. Database per Service: este patrón en ABC Jobs contribuye significativamente a la escalabilidad, el aislamiento de datos y la integridad de los datos, abordando así los ASRs priorizados en el diseño del sistema. Cada servicio tiene su propia base de datos dedicada, lo que permite una gestión más eficiente, una escalabilidad independiente y un mayor control sobre la integridad de los datos.

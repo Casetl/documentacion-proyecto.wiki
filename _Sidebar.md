@@ -26,3 +26,7 @@
 * [Refinamiento estrategia de pruebas](Estrategia-de-pruebas-S4)
 * [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Video de evidencias](https://uniandes.voicethread.com/share/24148996/)
+
+## Semana 5
+
+

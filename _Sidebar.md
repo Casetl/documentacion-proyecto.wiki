@@ -31,3 +31,6 @@
 
 * [Documento de Arquitectura Refinado](Documento-de-arquitectura-refinado-y-detallado)
 * [Diseño final de los experimentos](Diseño-final-de-los-experimentos)
+* [Refinamiento estrategia de pruebas](Estrategia-de-pruebas-S5)
+* [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
+* [Video de evidencias]

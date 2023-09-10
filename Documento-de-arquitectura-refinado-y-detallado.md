@@ -58,6 +58,9 @@ También podemos observar cómo tanto la aplicación web como la aplicación mó
 
 # c) Vista de Información
 
+![265272369-50a07711-af39-4204-9719-5a3abe5143e7](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/c31f7fd4-c158-485e-8b70-8abae8ee35f0)
+
+
 
 ## Estrategia de Replicación
 Con esta estrategia se busca los siguientes objetivos: 

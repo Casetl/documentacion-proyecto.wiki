@@ -40,7 +40,14 @@ En la arquitectura para el sistema ABC Jobs, los conectores desempeñan un papel
 
 # b) Vista de despliegue
 
+En el diagrama de despliegue que se presenta a continuación, se exhibe la asignación estratégica de los diversos componentes del sistema a los nodos de ejecución correspondientes. Este diagrama proporciona una representación visual que permite entender cómo se distribuyen y ejecutan los diferentes elementos del sistema en su entorno operativo
+
 ![Despliegue](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/738a0275-ef42-45ed-9ed3-b31fbe3dbf7f)
+
+Asimismo, el diagrama siguiente ilustra cómo se despliegan los componentes del sistema en un entorno de AWS (Amazon Web Services), empleando tecnologías que permiten adecuarse a las necesidades específicas del sistema. Este diagrama ofrece una visión  de la infraestructura en la nube utilizada, destacando cómo se han configurado los recursos en AWS para optimizar la escalabilidad, la integración de la información y la disponibilidad. 
+
+También podemos observar cómo tanto la aplicación web como la aplicación móvil se conectan a través del balanceador de carga, que se encarga de distribuir la carga entre dos zonas de disponibilidad. Cada zona de disponibilidad replica los componentes de la aplicación para garantizar la disponibilidad y redundancia del sistema. Esta arquitectura proporciona una alta disponibilidad y escalabilidad al distribuir la carga de manera equitativa y permitir la replicación de componentes en múltiples zonas de disponibilidad. De esta manera, se asegura que el sistema sea resistente a fallos y capaz de manejar un alto volumen de tráfico de usuarios."
+
 ![Diagrama en blanco (6)](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/c9a2c12f-8c3b-44fb-8a14-df38d856b692)
 
 

@@ -40,7 +40,13 @@ En la arquitectura para el sistema ABC Jobs, los conectores desempeñan un papel
 
 # b) Vista de despliegue
 
-![Despliegue](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/e249cc0e-2c3b-4aaf-b423-57c71399e7d3)
+![Despliegue](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/738a0275-ef42-45ed-9ed3-b31fbe3dbf7f)
+![Diagrama en blanco (6)](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/c9a2c12f-8c3b-44fb-8a14-df38d856b692)
+
+
+
+
+
 
 
 # c) Vista de Información

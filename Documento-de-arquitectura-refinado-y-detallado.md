@@ -30,11 +30,11 @@ Tanto el componente web como la aplicación móvil de ABC Jobs se comunicarán d
 En la arquitectura para el sistema ABC Jobs, los conectores desempeñan un papel fundamental para permitir la comunicación y la interacción entre los diversos componentes y servicios del sistema, a continuación se describen las clase de conectores involucrados en la arquitectura propuesta: 
 
 1. APIs de Microservicios: Cada microservicio (administrativo, proyectos, candidatos, empresas, evaluaciones, emparejamiento) debe exponer una API que permita a otros componentes interactuar con ellos. Estas APIs son esenciales para acceder a las funcionalidades y datos de cada microservicio.
-2. API de Orquestación: El microservicio de orquestación actúa como un punto de entrada principal para la interacción con otros microservicios. Utiliza APIs para comunicarse y coordinar las operaciones entre los microservicios individuales.
+2. API de Integración de servicios: El microservicio de orquestación actúa como un punto de entrada principal para la interacción con otros microservicios. Utiliza APIs para comunicarse y coordinar las operaciones entre los microservicios individuales.
 3. APIs de Integración Externa: Para la comunicación con sistemas externos, como Capacitaciones, el sistema utiliza APIs para intercambiar datos y gestionar proyectos, perfiles de empleados, etc.
-4. Colas de Mensajes entre el Orquestador y los demás Microservicios: El microservicio de orquestación utiliza colas de mensajes para enviar solicitudes a los microservicios individuales y recibir respuestas. Esto garantiza una comunicación confiable y permite el control de flujo entre los servicios.
-5. Balanceador de Carga para Microservicios: asegura la distribución adecuada de las solicitudes entre las instancias de microservicios en diferentes ubicaciones geográficas.
-6. Angular (Interfaz Web): Angular es un framework de desarrollo web que utiliza conectores internos para interactuar con las API de los microservicios. Los conectores en el código de Angular facilitan la comunicación y presentación de datos desde los microservicios a través de la interfaz de usuario.
+4. Colas de Mensajes entre el Orquestador y  Microservicios específicos : El microservicio de orquestación utiliza colas de mensajes para enviar solicitudes a los microservicios candidatos, empresas, evaluaciones, emparejamiento y recibir respuestas. Esto garantiza una comunicación confiable y permite el control de flujo entre los servicios.
+5. Balanceador de Carga para Microservicios: asegura la distribución adecuada de las solicitudes entre las instancias de microservicios en diferentes zonas de disponibilidad.
+6. Interfaz Web y móvil: tanto la interfaz web como móvil utilizan conectores internos para interactuar con la Api del servicio de orquestación o el balanceador de cargas. Los conectores en el código de Angular y de una app nativa Android facilitan la comunicación y presentación de datos desde los microservicios a través de la interfaz de usuario.
 7. Conectores de Bases de Datos: Los microservicios y otros componentes necesitan de conectores para acceder a las bases de datos que almacenan información sobre candidatos, proyectos, empresas y otras entidades relacionadas.
 
 
@@ -49,11 +49,6 @@ Asimismo, el diagrama siguiente ilustra cómo se despliegan los componentes del 
 También podemos observar cómo tanto la aplicación web como la aplicación móvil se conectan a través del balanceador de carga, que se encarga de distribuir la carga entre dos zonas de disponibilidad. Cada zona de disponibilidad replica los componentes de la aplicación para garantizar la disponibilidad y redundancia del sistema. Esta arquitectura proporciona una alta disponibilidad y escalabilidad al distribuir la carga de manera equitativa y permitir la replicación de componentes en múltiples zonas de disponibilidad. De esta manera, se asegura que el sistema sea resistente a fallos y capaz de manejar un alto volumen de tráfico de usuarios."
 
 ![Diagrama en blanco (6)](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/c9a2c12f-8c3b-44fb-8a14-df38d856b692)
-
-
-
-
-
 
 
 # c) Vista de Información
@@ -75,10 +70,6 @@ Para el alcance de los objetivos anteriormente propuestos se consideraran los si
 3. El balanceador de cargas se configura para distribuir de manera equitativa las solicitudes entrantes entre los nodos replicados, mejorando así el rendimiento y la disponibilidad de los datos.
 4. Se utiliza información de salud del nodo para tomar decisiones de enrutamiento inteligentes y garantizar una distribución equitativa de la carga de trabajo.
 5. Para reducir la latencia y mejorar el rendimiento, el balanceador de cargas utiliza el enrutamiento geográfico para dirigir a los usuarios a los nodos más cercanos a su ubicación geográfica. Esto garantiza que los usuarios tengan acceso a los datos y servicios de manera rápida y eficiente.
-
-
-
-
 
 
 # d) Patrones de diseño 

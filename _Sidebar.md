@@ -34,3 +34,12 @@
 * [Refinamiento estrategia de pruebas](Estrategia-de-pruebas-S5)
 * [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Video de evidencias](https://uniandes.voicethread.com/share/24224688/)
+
+
+## Semana 5
+
+* [Experimentos de arquitectura](Experimentos-de-arquitectura)
+* [Prototipo versión web/móvil](Prototipos-versión-web/móvil)
+* [Documento de arquitectura ajustado](Documento-de-arquitectura-ajustado-S6)
+* [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
+* [Video de evidencias]()

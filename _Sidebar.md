@@ -36,7 +36,7 @@
 * [Video de evidencias](https://uniandes.voicethread.com/share/24224688/)
 
 
-## Semana 5
+## Semana 6
 
 * [Experimentos de arquitectura](Experimentos-de-arquitectura)
 * [Prototipo versión web/móvil](Prototipos-versión-web/móvil)

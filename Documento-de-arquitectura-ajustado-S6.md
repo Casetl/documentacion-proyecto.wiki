@@ -1,0 +1,1 @@
+Documento de arquitectura ajustado S6

@@ -1,1 +1,7 @@
-Documento de arquitectura ajustado S6
+Como se ha destacado previamente, la fase de experimentación aún no ha concluido y, en consecuencia, no hemos obtenido los resultados necesarios para afinar la arquitectura que hemos propuesto. Sin embargo, en los siguientes puntos, compartiremos los aspectos clave de la arquitectura en la que estamos llevando a cabo el experimento. Una vez que dispongamos de los resultados concretos de esta fase de prueba, estaremos preparados para realizar los ajustes pertinentes en función de los hallazgos. Esta flexibilidad en nuestra aproximación nos permitirá optimizar la arquitectura de manera efectiva y basada en datos reales, asegurando que esté alineada de manera óptima con nuestros objetivos y requerimientos:
+
+![ABCJobs_Componentes](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/fda12513-53ab-4a45-9996-ac857733d9d1)  
+Uno de los cambios que se pueden presentar en nuestro modelo de arquitectura, es la utilización de colas de mensajería en los servicios de registros. Con el experimento, se validará si son útiles y necesarias en este punto.
+
+![ABCJobs_ColaMensajes](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/544a6780-11ab-4c50-a9fb-552cbc74769f)  
+Otro aspecto importante y el cual es nuestro punto de validación con el experimento, es revisar la degradación de los componentes de registros cuando estos se encuentren bajo alta demanda. Con la culminación del experimento se validará si esta arquitectura favorece la Escalabilidad de estos componentes y la disponibilidad del distema.

@@ -6,7 +6,7 @@
 
 A continuación se incluye el link al navegable del prototipo de la versión web de ABC JOBS
 
-https://xd.adobe.com/view/e51fd56d-8781-4c70-9747-212e7c1bad67-b04c/
+[PROTOTIPO NAVEGABLE](https://xd.adobe.com/view/e51fd56d-8781-4c70-9747-212e7c1bad67-b04c/)
 
 Se incluyen también los prototipos en pdf 
 

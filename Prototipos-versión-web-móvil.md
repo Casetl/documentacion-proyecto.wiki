@@ -17,7 +17,7 @@ Se incluyen también los prototipos en pdf
 
 A continuación se incluye el link al navegable del prototipo de la versión Móvil de ABC JOBS
 
-https://www.figma.com/proto/tegMz6y7Pqn7XeSDpA3YtW/Proyecto-mobile?type=design&node-id=9-541&t=NSpN5ztaWx1fSweJ-1&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=9%3A541&mode=design 
+[PROTOTIPO NAVEGABLE](https://www.figma.com/proto/tegMz6y7Pqn7XeSDpA3YtW/Proyecto-mobile?type=design&node-id=9-541&t=NSpN5ztaWx1fSweJ-1&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=9%3A541&mode=design)
 
 Se incluyen también el enlace a los prototipos en diseño
 

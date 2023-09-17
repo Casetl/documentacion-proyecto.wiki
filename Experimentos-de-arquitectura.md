@@ -9,7 +9,7 @@ Este experimento tiene como foco validar la siguiente parte de la arquitectura p
 Este punto en especificó, se encarga de recibir las solicitudes de creación de los candidatos en la plataforma de ABC Jobs, ponerlos en una cola y posteriormente crearlos, añadiendo su registro en la base de datos.
 
 En el siguiente video, se explica el avance de la ejecución del experimento:
-[Video avance de experimentos](https://uniandes.sharepoint.com/:v:/s/EquipodeestudioMISO/EbmmSCBXo59KpMfp0lAGUukBGPb8LKXwONCdK5nFfjy6SQ?e=HnO0K3)
+[Video avance de experimentos](https://uniandes.sharepoint.com/:v:/s/EquipodeestudioMISO/EbmmSCBXo59KpMfp0lAGUukBGPb8LKXwONCdK5nFfjy6SQ?e=Cfwany)
 
 ## b) Avance del análisis de resultados y justificación de las decisiones de diseño frente a los ASR
 Como se explicó en el video anterior, durante esta semana nos hemos centrado principalmente en el aprovisionamiento, codificación y despliegue de los componentes necesarios para llevar a cabo nuestro experimento. Hasta el momento, no disponemos de resultados concretos debido a esta fase inicial de preparación. Sin embargo, deseamos destacar algunos puntos que consideramos relevantes a medida que refinamos la arquitectura propuesta y avanzamos en el experimento:

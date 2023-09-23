@@ -41,13 +41,12 @@ Se incluyen también el enlace a los prototipos en diseño
 
 [ABCJOBS MÓVIL](https://www.figma.com/file/tegMz6y7Pqn7XeSDpA3YtW/Proyecto-mobile?type=design&node-id=0%3A1&mode=design&t=8xQ64pGKsuEbEdOb-1)
 
-### condiciones de usabilidad versión Móvil
+### Condiciones de usabilidad versión Móvil
 
 - Diseño de Interfaz de Usuario (UI) Atractivo: Utilizar pautas de diseño de Material Design de Google para crear una interfaz moderna y atractiva.
 Navegación Intuitiva: Implementar una navegación de menú sencilla y un flujo de trabajo lógico para permitir a los usuarios acceder rápidamente a las funciones clave.
 - Rendimiento Optimizado: Asegurarse de que la aplicación sea receptiva y rápida, minimizando los tiempos de carga y evitando bloqueos.
 Notificaciones Relevantes: Utilizar notificaciones push de manera estratégica para mantener a los usuarios informados sobre actualizaciones importantes y eventos relevantes.
-
 - Seguridad Móvil: Garantizar la seguridad de la aplicación mediante la autenticación segura de usuarios y el cifrado de datos sensibles.
 - Gestos Intuitivos: Integrar gestos táctiles familiares, como deslizar y tocar, para facilitar la interacción del usuario.
 - Personalización: Permitir a los usuarios personalizar su experiencia, como seleccionar preferencias de idioma y configurar notificaciones.

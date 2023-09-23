@@ -1,0 +1,1 @@
+Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación

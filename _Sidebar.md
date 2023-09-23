@@ -45,3 +45,6 @@
 * [Versión final prototipos](Prototipos-final-versión-web-móvil)
 * [Resultados experimentación](Experimentos-de-arquitectura-resultados)
 * [Documento arquitectura](Documento-de-arquitectura-ajustado-S7)
+* [Versión inicial plan de trabajo](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog)
+* [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
+* [Video de evidencias]

@@ -27,19 +27,21 @@
 * [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Video de evidencias](https://uniandes.voicethread.com/share/24148996/)
 
-## Semana 5
-
+## Semana 5  
 * [Documento de arquitectura refinado](Documento-de-arquitectura-refinado-y-detallado)
 * [Diseño final de los experimentos](Diseño-final-de-los-experimentos)
 * [Refinamiento estrategia de pruebas](Estrategia-de-pruebas-S5)
 * [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Video de evidencias](https://uniandes.voicethread.com/share/24224688/)
 
-
-## Semana 6
-
+## Semana 6  
 * [Experimentos de arquitectura](Experimentos-de-arquitectura)
 * [Prototipo versión web/móvil](Prototipos-versión-web-móvil)
 * [Documento de arquitectura ajustado](Documento-de-arquitectura-ajustado-S6)
 * [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Video de evidencias](https://uniandes.voicethread.com/share/24370549/)
+
+## Semana 7
+* [Versión final prototipos](Prototipos-final-versión-web-móvil)
+* [Resultados experimentación](Experimentos-de-arquitectura-resultados)
+* [Documento arquitectura](Documento-de-arquitectura-ajustado-S7)

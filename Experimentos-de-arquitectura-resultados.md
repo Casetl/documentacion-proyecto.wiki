@@ -1,4 +1,7 @@
 ## a) Evidencias de la experimentación  
+**Nota:**
+Repositorio del experimento: [Repositorio experimento](https://github.com/TheCodeTeamUni/documentacion-proyecto)
+
 Primero vamos a recapitular el experimento que tenemos planteado:  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/bddd2be2-1447-48d6-b747-896b468b4790)
 

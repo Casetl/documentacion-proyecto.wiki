@@ -38,4 +38,7 @@ En el diagrama de despliegue que se presenta a continuación, se exhibe la asign
 
 Así mismo, el diagrama siguiente ilustra cómo se despliegan los componentes del sistema en un entorno de AWS (Amazon Web Services), empleando tecnologías que permiten adecuarse a las necesidades específicas del sistema. Este diagrama ofrece una visión  de la infraestructura en la nube utilizada, destacando cómo se han configurado los recursos en AWS para optimizar la escalabilidad, la integración de la información y la disponibilidad. 
 
+![DespliegueF](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/4e60e90a-8794-48ee-93df-cfcd4d8923e0)
+
+
 También podemos observar cómo tanto la aplicación web como la aplicación móvil se conectan a través del balanceador de carga, que se encarga de distribuir la carga entre dos zonas de disponibilidad. Cada zona de disponibilidad replica los componentes de la aplicación para garantizar la disponibilidad y redundancia del sistema. Esta arquitectura proporciona una alta disponibilidad y escalabilidad al distribuir la carga de manera equitativa y permitir la replicación de componentes en múltiples zonas de disponibilidad. De esta manera, se asegura que el sistema sea resistente a fallos y capaz de manejar un alto volumen de tráfico de usuarios."

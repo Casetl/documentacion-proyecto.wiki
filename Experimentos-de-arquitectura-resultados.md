@@ -1,5 +1,4 @@
-## a) Evidencias de la experimentación  
-**Nota:**
+## a) Evidencias de la experimentación   
 Repositorio del experimento: [Repositorio experimento](https://github.com/TheCodeTeamUni/documentacion-proyecto)
 
 Primero vamos a recapitular el experimento que tenemos planteado:  

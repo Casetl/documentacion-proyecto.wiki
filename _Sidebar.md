@@ -48,3 +48,8 @@
 * [Versión inicial plan de trabajo](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog)
 * [Tablero del proyecto](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Video de evidencias](https://uniandes.voicethread.com/share/24506844/)
+
+## Semana 8
+
+
+

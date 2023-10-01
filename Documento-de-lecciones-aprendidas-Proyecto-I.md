@@ -1,9 +1,9 @@
-## Lecciones aprendidas
+# Lecciones aprendidas
 
-# Jose Palacio
+### Jose Palacio
 
-# Andres Alba
+### Andres Alba
 
-# Edwin Tapia
+### Edwin Tapia
 
-# Manuel Morales
+### Manuel Morales

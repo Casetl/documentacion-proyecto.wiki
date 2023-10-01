@@ -51,14 +51,8 @@
 
 ## Semana 8
 * [Documento arquitectura Final](Documento-de-arquitectura-ajustado-S8)
-* [Historias de usuario detalladas del Sprint 1 del Proyecto 2]()
+* [Historias de usuario detalladas del Sprint 1 del Proyecto 2](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3/backlog)
 * [Presentación del prototipo web móvil final](Presentación-del-prototipo-web---movil)
 * [Documento de lecciones aprendidas Proyecto I](Documento-de-lecciones-aprendidas-Proyecto-I)
-* [Plan de trabajo y tablero cerrados]()
+* [Plan de trabajo y tablero cerrados](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Video de evidencias]()
-
-
-
-
-
-

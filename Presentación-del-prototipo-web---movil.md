@@ -23,6 +23,8 @@
 
 ## Prototipo Móvil
 ### a) Prototipo final
+- Link al prototipo navegable
+[Prototipo navegable](https://www.figma.com/proto/tegMz6y7Pqn7XeSDpA3YtW/Proyecto-mobile?type=design&node-id=9-541&t=NSpN5ztaWx1fSweJ-1&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=9%3A541&mode=design)
 ### b) Documentación Técnica
 ### c) Guía de usuario
 

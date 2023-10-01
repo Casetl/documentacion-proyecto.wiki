@@ -2,7 +2,11 @@
 
 ### Jose Palacio
 
-### Andres Alba
+### Andrés Alba  
+
+El proyecto final 1, nos dejo grandes lecciones, entre ellas la importancia de la experimentación del software que vamos a diseñar. Muchas veces creemos que por haber estudiado cierto tema en particular, tenemos la certeza de que al momento a aplicarlo va a funcionar perfectamente y sin errores, pero nos encontramos con la realidad de que muchas veces es más complicado de lo que pensamos y estamos errados en nuestras suposiciones. 
+Eso fue nuestro caso, que pensamos que teníamos razón con nuestra suposición de arquitectura, pero que afortunadamente, nos dimos cuenta que estaba errada y tuvimos la oportunidad de cambiarla a tiempo, sin afectar el proceso futuro de codificación. Tampoco creemos que nuestra arquitectura haya quedado 100% perfecta, pero es un poco mas precisa gracias a la experimentación que realizamos. 
+
 
 ### Edwin Tapia
 

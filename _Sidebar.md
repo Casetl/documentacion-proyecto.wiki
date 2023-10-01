@@ -50,6 +50,15 @@
 * [Video de evidencias](https://uniandes.voicethread.com/share/24506844/)
 
 ## Semana 8
+* [Documento arquitectura Final](Documento-de-arquitectura-ajustado-S8)
+* [Historias de usuario detalladas del Sprint 1 del Proyecto 2]()
+* [Presentación del prototipo web/móvil final](Presentación-del-prototipo-web/móvil-final)
+* [Documento de lecciones aprendidas Proyecto I](Documento-de-lecciones-aprendidas-Proyecto-I)
+* [Plan de trabajo y tablero cerrados]()
+* [Video de evidencias]()
+
+
+
 
 
 

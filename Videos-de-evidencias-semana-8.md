@@ -6,7 +6,7 @@
 
 > [Video semana 8](https://uniandes.voicethread.com/share/24622239/)
 
-* Video de presentacion final
+* Video de presentación final
 
 > [Video presentación final](https://uniandes.voicethread.com/share/24622430/)
 

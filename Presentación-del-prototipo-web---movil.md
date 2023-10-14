@@ -8,7 +8,8 @@
 > https://xd.adobe.com/view/e51fd56d-8781-4c70-9747-212e7c1bad67-b04c/
 
 - Prototipos pdf
-> [ABC Jobs (Web).pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/12777409/ABC.Jobs.Web.pdf)
+> [ABC JOBS (WEB).pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/12908122/ABC.JOBS.WEB.pdf)
+
 
 
 ### b) Documentación Técnica

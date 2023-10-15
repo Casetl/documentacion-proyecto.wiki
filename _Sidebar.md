@@ -58,7 +58,7 @@
 * [Videos de evidencias](https://github.com/TheCodeTeamUni/documentacion-proyecto/wiki/Videos-de-evidencias-semana-8)
 
 ## Sprint 1 - Semana 1
-* [Burndown Chart]
-* [Velocity time Chart]
-* [Business value Chart]
-* [Prácticas Devops]
+* [Burndown Chart](Sprint-1-%E2%80%90-Semana-1#sprint-burndown-chart)
+* [Velocity time Chart](Sprint-1-%E2%80%90-Semana-1#velocity-time-chart)
+* [Business value Chart](Sprint-1-%E2%80%90-Semana-1#business-value-chart)
+* [Prácticas Devops](Sprint-1-%E2%80%90-Semana-1#pr%C3%A1cticas-devops)

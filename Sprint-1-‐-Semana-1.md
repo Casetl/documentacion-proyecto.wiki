@@ -30,11 +30,35 @@ Sprintbacklog y asignación de tareas por integrante
 Código integración continua:  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/4d80a857-c7fa-4da6-91f6-c29d6d7c1aaa)  
 
-Gráfica de red para los commits:  
-![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/6db43a91-c2dd-475b-8c8d-7e4178e8c5cf)
+Pipelines de integración continua:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/c6e0d9e0-b493-4947-bf3b-4a9f3e647faf)
+
 
 ## Prácticas de despliegue continua
 
+Historial de despliegue continuo:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/01cb4b74-853e-480f-89c9-dc3bdd8d7b14)
+
+Pipeline de despliegue continuo:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/065ede08-4f65-4e16-b4db-3be7b03aaa57)
+
+## Flujo de trabajo y estrategia de versionamiento
+
+Gráfica de red para los commits:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/6db43a91-c2dd-475b-8c8d-7e4178e8c5cf)
+
+Vamos a realizar un tag release al finalizar este primer sprint, para dejar la evidencia de finalización.
+
+## Commits y pull request
+
+Repositorio Mobile:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/7387b785-220c-45d3-aa04-c626684fda1b)
+
+Repositorio Frontend:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/451a43fd-cad8-42c8-bc7f-332ef20353f7)
+
+Repositorio Banckend:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/20b83401-d6d8-4287-894c-118acb27a24d)
 
 
 

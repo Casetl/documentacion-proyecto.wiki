@@ -7,15 +7,14 @@ Comparación del trabajo planeado contra el trabajo realizado
 ## Informe de trabajo completado
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/bb702964-d1ff-4fb8-aaa5-cae499eda3a4)
 
+# Business value chart
+Cantidad de trabajo terminado en la semana  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/fd01b1b1-3f23-4d30-8afe-bf3e8a482d64)
+
 
 # Velocity time chart
 Valor de negocio entregado a la organización  
 ![Screen Shot 2023-10-15 at 1 06 34 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/5b54d63e-61b1-4eb0-9bd2-ca4cd6e8e18c)
-
-
-# Business value chart
-Cantidad de trabajo terminado en la semana  
-![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/fd01b1b1-3f23-4d30-8afe-bf3e8a482d64)
 
 
 # Prácticas Devops

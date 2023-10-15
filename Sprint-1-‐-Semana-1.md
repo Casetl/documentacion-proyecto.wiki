@@ -14,7 +14,7 @@ Valor de negocio entregado a la organización
 
 # Business value chart
 Cantidad de trabajo terminado en la semana  
-![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/567d4995-5f13-4339-ab02-66f0bec7c983)
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/fd01b1b1-3f23-4d30-8afe-bf3e8a482d64)
 
 
 # Prácticas Devops

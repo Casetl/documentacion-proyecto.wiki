@@ -8,11 +8,13 @@ Comparación del trabajo planeado contra el trabajo realizado
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/240bd61d-a6a1-4660-8cae-91a53afd52e6)
 
 # Velocity time chart
-Valor de negocio entregado a la organización
+Valor de negocio entregado a la organización  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/3c17b200-a03b-4d41-a69a-33f4bef3e5ae)
 
 
 # Business value chart
-Cantidad de trabajo terminado en la semana
+Cantidad de trabajo terminado en la semana  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/567d4995-5f13-4339-ab02-66f0bec7c983)
 
 
 # Prácticas Devops
@@ -59,6 +61,10 @@ Repositorio Frontend:
 
 Repositorio Banckend:  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/20b83401-d6d8-4287-894c-118acb27a24d)
+
+
+## Revisión automática de código  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/24a14abd-a8ab-4256-ba54-de520cea43c6)
 
 
 

@@ -56,3 +56,9 @@
 * [Documento de lecciones aprendidas Proyecto I](Documento-de-lecciones-aprendidas-Proyecto-I)
 * [Plan de trabajo y tablero cerrados](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Videos de evidencias](https://github.com/TheCodeTeamUni/documentacion-proyecto/wiki/Videos-de-evidencias-semana-8)
+
+## Sprint 1 - Semana 1
+* [Burndown Chart]
+* [Velocity time Chart]
+* [Business value Chart]
+* [Prácticas Devops]

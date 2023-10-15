@@ -1,0 +1,42 @@
+# Sprint Burndown Chart  
+Comparación del trabajo planeado contra el trabajo realizado
+
+## Gráfica de trabajo pendiente en el sprint
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/76806567-bbf5-4c47-9ea8-07f89ab756a2)
+
+## Informe de trabajo completado
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/240bd61d-a6a1-4660-8cae-91a53afd52e6)
+
+# Velocity time chart
+Valor de negocio entregado a la organización
+
+
+# Business value chart
+Cantidad de trabajo terminado en la semana
+
+
+# Prácticas Devops
+Evidencias prácticas Devops
+
+## SprintBacklog  
+Sprintbacklog y asignación de tareas por integrante  
+[Sprint 1 - Desarrollo ](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)  
+
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/52cbc199-5894-4018-bcfb-d64d0d35dd98)  
+
+## Prácticas de integración continua  
+[URL Repositorios](https://github.com/orgs/TheCodeTeamUni/repositories)
+
+Código integración continua:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/4d80a857-c7fa-4da6-91f6-c29d6d7c1aaa)  
+
+Gráfica de red para los commits:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/6db43a91-c2dd-475b-8c8d-7e4178e8c5cf)
+
+## Prácticas de despliegue continua
+
+
+
+
+
+

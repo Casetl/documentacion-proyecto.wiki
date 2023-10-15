@@ -2,10 +2,10 @@
 Comparación del trabajo planeado contra el trabajo realizado
 
 ## Gráfica de trabajo pendiente en el sprint
-![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/c67dd39f-5c8c-4eaa-ae56-666ababf2613)
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/175650b2-184d-47a4-ac81-b14d50e5893e)
 
 ## Informe de trabajo completado
-![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/d6468a46-49e5-4e43-9254-c4c320d6e299)
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/bb702964-d1ff-4fb8-aaa5-cae499eda3a4)
 
 
 # Velocity time chart

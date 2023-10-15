@@ -9,7 +9,7 @@ Comparación del trabajo planeado contra el trabajo realizado
 
 # Velocity time chart
 Valor de negocio entregado a la organización  
-![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/3c17b200-a03b-4d41-a69a-33f4bef3e5ae)
+![Screen Shot 2023-10-15 at 1 06 34 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/5b54d63e-61b1-4eb0-9bd2-ca4cd6e8e18c)
 
 
 # Business value chart

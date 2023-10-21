@@ -11,7 +11,10 @@ Comparación del trabajo planeado contra el trabajo realizado
 Cantidad de trabajo terminado en la semana 
 
 # Release Burndown Chart  
-Representa la cantidad de puntos de historia faltantes al inicip y final de cada Sprint  
+Representa la cantidad de puntos de historia faltantes al inicio y final de cada Sprint  
+![imagen](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/fdef29e8-f7ae-4800-b741-3c3788780aa7)
+
+
 
 # Code coverage chart  
 ## Code coverage frontend

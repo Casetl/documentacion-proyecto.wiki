@@ -3,13 +3,12 @@ Comparación del trabajo planeado contra el trabajo realizado
 
 ## Gráfica de trabajo pendiente en el sprint  
 
-## Informe de trabajo completado  
+## Informe de trabajo completado 
+
+# Velocity time chart 
 
 # Business value chart
 Cantidad de trabajo terminado en la semana 
-
-
-# Velocity time chart
 
 # Release Burndown Chart  
 Representa la cantidad de puntos de historia faltantes al inicip y final de cada Sprint  

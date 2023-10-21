@@ -57,9 +57,18 @@
 * [Plan de trabajo y tablero cerrados](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
 * [Videos de evidencias](https://github.com/TheCodeTeamUni/documentacion-proyecto/wiki/Videos-de-evidencias-semana-8)
 
-## Sprint 1 - Semana 1
+## Sprint 1 - Semana 1 (Inicio)
 * [Burndown Chart](Sprint-1-%E2%80%90-Semana-1#sprint-burndown-chart)
 * [Velocity time Chart](Sprint-1-%E2%80%90-Semana-1#velocity-time-chart)
 * [Business value Chart](Sprint-1-%E2%80%90-Semana-1#business-value-chart)
 * [Prácticas Devops](Sprint-1-%E2%80%90-Semana-1#pr%C3%A1cticas-devops)
 * [Video de evidencias](https://uniandes.voicethread.com/share/24920222/)
+
+## Sprint 1 - Semana 2 (Finalización)
+* [Burndown Chart](Sprint-1-%E2%80%90-Semana-2#sprint-burndown-chart)
+* [Velocity time Chart](Sprint-1-%E2%80%90-Semana-2#velocity-time-chart)
+* [Business value Chart](Sprint-1-%E2%80%90-Semana-2#business-value-chart)
+* [Release burndown chart](Sprint-1-%E2%80%90-Semana-2#release-burndown-chart)
+* [Code coverage chart](Sprint-1-%E2%80%90-Semana-2#code-coverage-chart)
+* [Demostración funcionalidad](Sprint-1-%E2%80%90-Semana-2#demotraci%C3%B3n-de-funcionalidad)
+* [Retrospectiva](Sprint-1-%E2%80%90-Semana-2#retrospectiva)

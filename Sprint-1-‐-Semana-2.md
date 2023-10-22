@@ -48,9 +48,14 @@ Users: https://github.com/TheCodeTeamUni/backend-users-proyecto
 * Repositorio: https://github.com/TheCodeTeamUni/frontend-proyecto  
 
 * Commits:  
+  https://github.com/TheCodeTeamUni/frontend-proyecto/commits/main
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/e36ebb1e-16a2-40df-9b9d-5e8ef0efba8f)
+
 
 
 * Pull Request:
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/c94f07ec-4298-4e1b-9cbf-fce01c16e0bf)
+
 
 
 ### Código Mobile
@@ -70,6 +75,8 @@ Users: https://github.com/TheCodeTeamUni/backend-users-proyecto
 
 ### Código Frontend
 * Flujo trabajo:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/88a820de-ecbe-4ff1-9878-db49174246dc)
+
 * Versión 1:
 
 ### Código Mobile

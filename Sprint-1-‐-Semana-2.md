@@ -18,6 +18,12 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 
 # Code coverage chart  
 ## Code coverage frontend
+![Pruebas Unitarias](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/465970be-f862-44f0-a3b0-a35a17339fa3)
+
+![Code Coverage](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/84469191-6637-4448-8046-cd40eb4f745a)
+
+![Pruebas End to End](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/561ab685-7cbc-4bb5-8d3e-06b7f40013ab)
+
 
 ## Code coverage backend
 

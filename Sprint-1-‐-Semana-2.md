@@ -26,7 +26,10 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 ![Pruebas End to End](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/561ab685-7cbc-4bb5-8d3e-06b7f40013ab)
 
 
-## Code coverage backend
+## Code coverage backend  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/185db4d1-67c5-4702-a0d9-9f5c6a9c2497)  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/20836edb-4ff0-4209-a82a-ffb6d85e6a82)  
+
 
 # Demotración de funcionalidad
 Video de demostración del resumen de los entregables del sprint

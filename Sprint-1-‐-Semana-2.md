@@ -35,7 +35,8 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 
 # Demotración de funcionalidad
 
-## Url Aplicación Web: http://jobs-app-frontends-angular.s3-website-us-east-1.amazonaws.com/landing
+## Url Aplicación Web 
+> http://jobs-app-frontends-angular.s3-website-us-east-1.amazonaws.com/landing
 ## Video de demostración del resumen de los entregables del sprint
 
 # Evidencias Devops  

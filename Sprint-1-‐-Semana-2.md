@@ -78,6 +78,8 @@ Users: https://github.com/TheCodeTeamUni/backend-users-proyecto
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/88a820de-ecbe-4ff1-9878-db49174246dc)
 
 * Versión 1:
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/74f4f753-dd45-4e59-950c-d17ff7698c23)
+
 
 ### Código Mobile
 * Flujo trabajo:  

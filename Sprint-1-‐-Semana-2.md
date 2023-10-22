@@ -8,7 +8,9 @@ Comparación del trabajo planeado contra el trabajo realizado
 # Velocity time chart 
 
 # Business value chart
-Cantidad de trabajo terminado en la semana 
+Cantidad de trabajo terminado en la semana  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/fd38dd0c-42af-4c06-a45c-55ffd6f38664)
+
 
 # Release Burndown Chart  
 Representa la cantidad de puntos de historia faltantes al inicio y final de cada Sprint  

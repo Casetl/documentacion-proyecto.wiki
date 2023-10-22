@@ -36,8 +36,7 @@ Video de demostración del resumen de los entregables del sprint
 ### Código Backend
 * Repositorio: https://github.com/TheCodeTeamUni/backend-users-proyecto
 
-* Commits:  
- https://github.com/TheCodeTeamUni/backend-users-proyecto/commits/main
+* Commits:  https://github.com/TheCodeTeamUni/backend-users-proyecto/commits/main
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/c9b2d462-ae0d-4b32-aadc-d4882c06014e)
 
 * Pull Request:  

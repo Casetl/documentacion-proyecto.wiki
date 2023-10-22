@@ -68,13 +68,15 @@ Video de demostración del resumen de los entregables del sprint
 ### Código Backend
 * Flujo trabajo:
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/4b9d1407-5f2b-4cad-8cee-286d00361981)
-* Versión 1:
+* Versión 1: https://github.com/TheCodeTeamUni/backend-users-proyecto/releases/tag/v1.0  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/57da76fa-eef2-4397-86c2-ef134ab91638)
+
 
 ### Código Frontend
 * Flujo trabajo:  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/88a820de-ecbe-4ff1-9878-db49174246dc)
 
-* Versión 1:
+* Versión 1: https://github.com/TheCodeTeamUni/frontend-proyecto/releases/tag/v1.0
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/74f4f753-dd45-4e59-950c-d17ff7698c23)
 
 

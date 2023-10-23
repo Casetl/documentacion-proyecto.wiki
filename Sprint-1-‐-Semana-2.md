@@ -123,6 +123,14 @@ Nuestro progreso en cada tarea se ve acorde a lo esperado y por ende tenemos un 
 
 ## ¿Qué no salió bien en el Sprint?
 
+Somos conscientes de que, a pesar de entregar todos los elementos a tiempo y de aplicar excelentes prácticas en el desarrollo de nuestros componentes, no todo transcurrió de manera perfecta. Nos enfrentamos a una serie de desafíos que impactaron negativamente en la velocidad que habíamos planificado inicialmente para el sprint, lo que nos obligó a invertir más tiempo del previamente definido. A continuación, destacamos los obstáculos más significativos que encontramos:
+
+* La definición de los elementos de salida del backend no fueron muy claros y a la hora de integrar con lo componentes frontend se presentaron varias inconsistencias que requirieron mas tiempo de desarrollo.
+* La integración con el back-end resultó ser un desafío considerable, ya que demandó una curva de aprendizaje muy empinada al intentar comprender la mejor manera de llevarla a cabo.
+* En algunas historias de usuarios se definieron tareas que no eran necesarias, ya que muchas se realizaban desde otro componente.
+* Planeamos quizás mas puntos de la capacidad del equipo y por ende fue necesario invertir mas tiempo del que inicialmente teníamos planeado.
+* Reuniones mas eficientes, es necesario llegar a las reuniones con los puntos claros de que tenemos y los diferentes bloqueos que se presenten
+
 ## ¿Cómo se puede mejorar en el siguiente Sprint?
 
 

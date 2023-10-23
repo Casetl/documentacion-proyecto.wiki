@@ -145,8 +145,6 @@ Somos conscientes de que, a pesar de entregar todos los elementos a tiempo y de 
 
 ![Screen Shot 2023-10-22 at 7 29 06 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/8f9a032e-304c-4c7f-98b3-db6bc9a2acd5)
 
-# Video evidencia cierre de sprint
-https://uniandes.sharepoint.com/:v:/s/EquipodeestudioMISO/EXw_OfEOQa9MoyweuCPlv6sBHtm98ydm0S4aNpRsyZJntQ?e=fyOHM3
 
 
 

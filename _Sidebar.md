@@ -73,4 +73,4 @@
 * [Demostración funcionalidad](Sprint-1-%E2%80%90-Semana-2#demotraci%C3%B3n-de-funcionalidad)
 * [Prácticas Devops](Sprint-1-%E2%80%90-Semana-2#evidencias-devops)
 * [Retrospectiva](Sprint-1-%E2%80%90-Semana-2#retrospectiva)
-* [Video Cierre Sprint](https://github.com/TheCodeTeamUni/documentacion-proyecto/wiki/Sprint-1-%E2%80%90-Semana-2#video-evidencia-cierre-de-sprint)
+* [Video Cierre Sprint](https://uniandes.voicethread.com/myvoice/thread/25146554)

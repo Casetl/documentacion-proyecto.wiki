@@ -111,6 +111,16 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
  
 ## ¿Qué salió bien en el Sprint?
 
+Varios aspectos del sprint resultaron altamente favorables, dado que logramos alcanzar con éxito los objetivos establecidos para cada una de las historias de usuario, al tiempo que entregamos un código impecable siguiendo sólidas prácticas de desarrollo. No obstante, deseamos resaltar especialmente aquellas que consideramos de mayor relevancia:
+
+* Se realizo un proceso de despliegue en la nube que nos permite tener disponible los artefactos del backend, sin necesidad de desplegarlo localmente en nuestras maquinas.
+* Se cumplió con un code coverage mínimo del 80% para los componentes del backend y del frontend
+* Se presenta una app basada en una arquitectura MVVM utilizando patrones muy estructurados y ordenados de codificación android.
+Nuestro progreso en cada tarea se ve acorde a lo esperado y por ende tenemos un burndown chart acorde a lo planeado.
+* Se mantiene una muy buena comunicación dentro del equipo y esto nos permitió ser mas ordenados a la hora de integrar los diferentes componentes de nuestro sistema.
+* Las interfaces de usuario de los dos componentes de Frontend (Android y Web) son claramente agradables y usables para los clientes.
+* Se automatizan de forma exitosa los despliegues de los componentes de backend, permitiéndonos ser mas ágiles a la hora de entregar.
+
 ## ¿Qué no salió bien en el Sprint?
 
 ## ¿Cómo se puede mejorar en el siguiente Sprint?

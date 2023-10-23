@@ -45,6 +45,7 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 > https://github.com/TheCodeTeamUni/mobile-proyecto/blob/main/apk/app-debug.apk
 
 ## Video de demostración del resumen de los entregables del sprint
+> https://uniandes.sharepoint.com/:v:/s/EquipodeestudioMISO/EWiCqoucMy9CvRS1dMli0UkBaacvjNq07aQA8q3m8kDWGg?e=kQTRAN
 
 
 # Evidencias Devops  

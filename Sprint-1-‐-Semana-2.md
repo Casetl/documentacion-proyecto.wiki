@@ -112,6 +112,7 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/131f217d-8c93-4eef-b308-5491b99ec417)
 
 
+
 # Retrospectiva 
 
 ![Screen Shot 2023-10-22 at 7 25 01 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/a5d9e238-e098-439c-8771-7aa7e10e274e)

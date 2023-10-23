@@ -71,4 +71,5 @@
 * [Release burndown chart](Sprint-1-%E2%80%90-Semana-2#release-burndown-chart)
 * [Code coverage chart](Sprint-1-%E2%80%90-Semana-2#code-coverage-chart)
 * [Demostración funcionalidad](Sprint-1-%E2%80%90-Semana-2#demotraci%C3%B3n-de-funcionalidad)
+* [Prácticas Devops](Sprint-1-%E2%80%90-Semana-2#evidencias-devops)
 * [Retrospectiva](Sprint-1-%E2%80%90-Semana-2#retrospectiva)

@@ -117,7 +117,7 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 
 ![Screen Shot 2023-10-22 at 7 25 01 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/a5d9e238-e098-439c-8771-7aa7e10e274e)
 
-[Link Retrospectiva](https://miro.com/app/board/uXjVPEP6-QE=/?share_link_id=807768404754)
+## [Link Retrospectiva](https://miro.com/app/board/uXjVPEP6-QE=/?share_link_id=807768404754)
  
 ## ¿Qué salió bien en el Sprint?
 

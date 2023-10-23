@@ -108,7 +108,7 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 
 ## ¿Qué no salió bien en el Sprint?
 
-## ¿Cómo se puede mejorar en el siguientr Sprint?
+## ¿Cómo se puede mejorar en el siguiente Sprint?
 
 
 

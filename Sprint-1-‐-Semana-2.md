@@ -2,10 +2,14 @@
 Comparación del trabajo planeado contra el trabajo realizado  
 
 ## Gráfica de trabajo pendiente en el sprint  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/549bf9aa-0523-433a-a97a-6b4dcfbad370)
 
 ## Informe de trabajo completado 
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/394df454-f30f-4005-b706-63b8ca91e840)
 
 # Velocity time chart 
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/b0319c77-0dcc-44ab-b793-3d2ae7dfeb39)
+
 
 # Business value chart
 Cantidad de trabajo terminado en la semana  
@@ -15,7 +19,6 @@ Cantidad de trabajo terminado en la semana
 # Release Burndown Chart  
 Representa la cantidad de puntos de historia faltantes al inicio y final de cada Sprint  
 ![imagen](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/fdef29e8-f7ae-4800-b741-3c3788780aa7)
-
 
 
 # Code coverage chart  
@@ -37,7 +40,12 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 
 ## Url Aplicación Web 
 > http://jobs-app-frontends-angular.s3-website-us-east-1.amazonaws.com/landing
+
+## APK Aplicación Mobile
+> https://github.com/TheCodeTeamUni/mobile-proyecto/blob/main/apk/app-debug.apk
+
 ## Video de demostración del resumen de los entregables del sprint
+
 
 # Evidencias Devops  
 ## Commits / pullrequest  
@@ -56,21 +64,18 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 * Commits:   https://github.com/TheCodeTeamUni/frontend-proyecto/commits/main
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/e36ebb1e-16a2-40df-9b9d-5e8ef0efba8f)
 
-
-
 * Pull Request:
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/c94f07ec-4298-4e1b-9cbf-fce01c16e0bf)
-
 
 
 ### Código Mobile
 * Repositorio: https://github.com/TheCodeTeamUni/mobile-proyecto
 
-* Commits:
+* Commits: https://github.com/TheCodeTeamUni/mobile-proyecto/commits/main  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/341f9c9e-a132-4c57-893b-41e57f7fdc8f)
 
-
-* Pull Request:
-
+* Pull Request:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/5cd1def5-ed92-4231-8e15-74e20d714660)
 
 ## Flujo de trabajo y estrategia de versionamiento
 ### Código Backend
@@ -90,7 +95,11 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 
 ### Código Mobile
 * Flujo trabajo:  
-* Versión 1:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/12c8e06d-9867-4511-830f-bed5f0f68dc4)
+
+* Versión 1: https://github.com/TheCodeTeamUni/mobile-proyecto/releases/tag/v1.0   
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/9cfb186f-2b2f-4a47-afc8-9f424313aa23)
+  
 
 ## Ejecución de pruebas
 
@@ -102,12 +111,11 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/131f217d-8c93-4eef-b308-5491b99ec417)
 
 
-
 # Retrospectiva 
 
 ![Screen Shot 2023-10-22 at 7 25 01 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/a5d9e238-e098-439c-8771-7aa7e10e274e)
 
-[link_retrospectiva](https://miro.com/app/board/uXjVPEP6-QE=/?share_link_id=807768404754)
+[Link Retrospectiva](https://miro.com/app/board/uXjVPEP6-QE=/?share_link_id=807768404754)
  
 ## ¿Qué salió bien en el Sprint?
 

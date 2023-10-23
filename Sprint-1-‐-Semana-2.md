@@ -103,7 +103,10 @@ Representa la cantidad de puntos de historia faltantes al inicio y final de cada
 
 
 
-# Retrospectiva  
+# Retrospectiva 
+
+[link_retrospectiva](https://miro.com/app/board/uXjVPEP6-QE=/?share_link_id=807768404754)
+ 
 ## ¿Qué salió bien en el Sprint?
 
 ## ¿Qué no salió bien en el Sprint?

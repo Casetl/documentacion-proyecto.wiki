@@ -1,18 +1,26 @@
 # Sprint Burndown Chart  
 Comparación del trabajo planeado contra el trabajo realizado
 
-## Gráfica de trabajo pendiente en el sprint  
+## Gráfica de trabajo pendiente en el sprint 
+![imagen](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/733ac797-7373-45b1-8937-d8ec38404ff6) 
 
 ## Informe de trabajo completado  
+![imagen](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/06618437-76b9-490e-9094-09cebcf0d7de)
 
 # Business value chart
 Cantidad de trabajo terminado en la semana  
+![imagen](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/ce19b888-2f39-4858-accf-b8ea273fa9bb)
+
 
 # Velocity time chart
 Valor de negocio entregado a la organización 
 
 # Prácticas Devops
-Evidencias prácticas Devops  
+Evidencias prácticas Devops 
+[Sprint 2](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
+
+![imagen](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/5a84c9dd-feaa-40cc-94a7-6d75f8ca8676)
+
 
 ## SprintBacklog  
 Sprintbacklog y asignación de tareas por integrante  

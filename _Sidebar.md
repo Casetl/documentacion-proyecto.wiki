@@ -80,4 +80,4 @@
 * [Velocity time Chart](Sprint-2-%E2%80%90-Semana-3#velocity-time-chart)
 * [Business value Chart](Sprint-2-%E2%80%90-Semana-3#business-value-chart)
 * [Prácticas Devops](Sprint-2-%E2%80%90-Semana-3#pr%C3%A1cticas-devops)
-* [Video de evidencias](#)
+* [Video de evidencias](https://voicethread.com/share/25189895/)

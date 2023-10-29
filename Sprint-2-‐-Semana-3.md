@@ -19,10 +19,6 @@ Valor de negocio entregado a la organización
 
 # Prácticas Devops
 Evidencias prácticas Devops 
-[Sprint 2](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)
-
-![imagen](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/5a84c9dd-feaa-40cc-94a7-6d75f8ca8676)
-
 
 ## SprintBacklog  
 Sprintbacklog y asignación de tareas por integrante  

@@ -14,6 +14,8 @@ Cantidad de trabajo terminado en la semana
 
 # Velocity time chart
 Valor de negocio entregado a la organización 
+![Screen Shot 2023-10-29 at 2 52 29 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/18e46e10-ce88-497e-bce8-5dbf9dabe490)
+
 
 # Prácticas Devops
 Evidencias prácticas Devops 

@@ -52,21 +52,30 @@ Sprintbacklog y asignación de tareas por integrante
 
 ## Flujo de trabajo y estrategia de versionamiento  
 
-### Gráfica de red para los commits:  
-
 Vamos a realizar un tag release al finalizar este primer sprint, para dejar la evidencia de finalización. 
 
 ## Commits y pull request  
 
 ### Repositorio Mobile: 
--> https://github.com/TheCodeTeamUni/mobile-proyecto
+https://github.com/TheCodeTeamUni/mobile-proyecto
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/1ede5c45-99c3-4631-acca-1345ab73f205)
+
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/3f958a2a-6aef-482f-bda7-f62f7466c7f4)
 
 
 ### Repositorio Frontend: 
+https://github.com/TheCodeTeamUni/frontend-proyecto
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/ce66aa39-bac9-48e6-a803-af3bd919ecea)
+
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/56cb2fd8-8ac0-47d4-bc89-21bf8054afcd)
 
 
 ### Repositorio Banckend: 
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/2b9d8891-2fc0-4dd2-95e6-d84f29ea0c83)
+
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/bb2b65ff-6119-45f4-8cf1-db025f6e828f)
 
 
 ## Revisión automática de código 
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/c502f6ac-d6db-4e34-99b0-d02cc115481b)
 

@@ -16,21 +16,29 @@ Evidencias prácticas Devops
 
 ## SprintBacklog  
 Sprintbacklog y asignación de tareas por integrante  
+[Sprint 2 - Desarrollo](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/1322738d-9d38-4458-9c51-68de690ebe81)
+
 
 ## Prácticas de integración continua  
 [URL Repositorios](https://github.com/orgs/TheCodeTeamUni/repositories)  
 
 ### Código integración continua:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/17a986da-18ef-4039-a1ba-e58ca795b6ef)
 
 
 ### Pipelines de integración continua: 
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/09c7e8a1-ea0f-4f28-9e63-33ccc5201471)
 
 
 ## Prácticas de despliegue continua  
 
 ### Historial de despliegue continuo: 
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/8b976ade-b2bf-4989-958b-5dd1ac8cedd3)
 
-### Pipeline de despliegue continuo:
+### Pipeline de despliegue continuo:  
+![pipelineCICD](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/1b904f33-c31b-498c-848e-7b473605d4a0)
+
 
 ## Flujo de trabajo y estrategia de versionamiento  
 

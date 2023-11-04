@@ -71,13 +71,13 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 
 ## Flujo de trabajo y estrategia de versionamiento
-### Código Backend
+### Código Backend  
+( Se muestra el componente usuarios, pero para los demás componentes ya se tienen sus debidos tags)
 * Flujo trabajo:  
-![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/a8cbf333-f83c-4611-af82-8029129a6bdd)
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/e0889014-40fb-4477-91ef-ba37321da471)
 
-* Versión 2:  
-
-
+* Versión 2: https://github.com/TheCodeTeamUni/backend-users-proyecto/releases/tag/v2.0   
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/be8463ae-2c8e-4f40-9cde-a1c743e423ca)
 
 ### Código Frontend
 * Flujo trabajo:  

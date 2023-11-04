@@ -81,3 +81,15 @@
 * [Business value Chart](Sprint-2-%E2%80%90-Semana-3#business-value-chart)
 * [Prácticas Devops](Sprint-2-%E2%80%90-Semana-3#pr%C3%A1cticas-devops)
 * [Video de evidencias](https://voicethread.com/share/25189895/)
+
+
+## Sprint 2 - Semana 4 (Finalización)
+* [Burndown Chart](Sprint-2-%E2%80%90-Semana-4#sprint-burndown-chart)
+* [Velocity time Chart](Sprint-2-%E2%80%90-Semana-4#velocity-time-chart)
+* [Business value Chart](Sprint-2-%E2%80%90-Semana-4#business-value-chartt)
+* [Release burndown chart](Sprint-2-%E2%80%90-Semana-4#release-burndown-chart)
+* [Code coverage chart](Sprint-2-%E2%80%90-Semana-4#code-coverage-chart)
+* [Demostración funcionalidad](Sprint-2-%E2%80%90-Semana-4#demostraci%C3%B3n-de-funcionalidad)
+* [Prácticas Devops](Sprint-2-%E2%80%90-Semana-4#evidencias-devops)
+* [Retrospectiva](Sprint-2-%E2%80%90-Semana-4#retrospectiva)
+* [Video Cierre Sprint](#)

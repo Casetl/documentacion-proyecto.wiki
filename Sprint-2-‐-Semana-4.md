@@ -1,0 +1,110 @@
+# Sprint Burndown Chart   
+Comparación del trabajo planeado contra el trabajo realizado  
+
+## Gráfica de trabajo pendiente en el sprint
+
+## Informe de trabajo completado 
+
+# Velocity time chart 
+
+# Business value chart
+
+# Release Burndown Chart  
+
+# Code coverage chart
+  
+## Code coverage frontend
+### Pruebas Unitarias
+
+### Code coverage 
+
+### Pruebas End to End  
+
+## Code coverage backend
+### Pruebas unitarias  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/5116f951-f251-4027-8c3d-fd31f0d30dc1)
+
+## Code Coverage  
+A continuación se presenta de cobertura de las pruebas en los componentes que ahora tenemos para el Backend, Users, Aspirant e Integrator:  
+![covergaeBack](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/26c1a398-3408-4420-b172-dd4e84d88172)
+
+# Demostración de funcionalidad
+
+## Url Aplicación Web
+> http://jobs-app-frontends-angular.s3-website-us-east-1.amazonaws.com/landing
+
+## APK Aplicación Mobile  
+
+## Video de demostración de la aplicación Web y Móvil
+
+
+# Evidencias Devops  
+## Commits / pullrequest  
+### Código Backend
+* Repositorio Integrator: https://github.com/TheCodeTeamUni/backend-inte-proyecto
+* Repositorio Users: https://github.com/TheCodeTeamUni/backend-users-proyecto
+* Repositorio Aspirant: https://github.com/TheCodeTeamUni/backend-aspirant-proyecto
+
+Se presentaran los commits y Pull Request del componente integrador, en los respectivos repositorios, se encontrá los commits y pull request de los demás componentes:
+* Commits: https://github.com/TheCodeTeamUni/backend-inte-proyecto/commits/main  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/611426db-de65-4ea1-8e61-559d3a763b5d)
+
+* Pull Request:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/3f68cdaa-8e1e-4a04-aad8-c92dafc42630)
+
+### Código Frontend  
+* Repositorio: https://github.com/TheCodeTeamUni/frontend-proyecto 
+
+* Commits: 
+
+
+* Pull Request:
+
+
+### Código Mobile
+* Repositorio: https://github.com/TheCodeTeamUni/mobile-proyecto 
+
+* Commits: 
+
+
+* Pull Request:  
+
+
+## Flujo de trabajo y estrategia de versionamiento
+### Código Backend
+* Flujo trabajo:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/a8cbf333-f83c-4611-af82-8029129a6bdd)
+
+* Versión 2:  
+
+
+
+### Código Frontend
+* Flujo trabajo:  
+
+* Versión 2:
+
+
+### Código Mobile
+* Flujo trabajo:  
+
+* Versión 2:
+
+
+## Ejecución de pruebas
+
+## Ejecución de pruebas automática del código
+### Código Backend  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/3e955937-0819-40b0-a3f3-307d3d5d90e6)
+
+### Código Frontend  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/131f217d-8c93-4eef-b308-5491b99ec417)
+
+
+# Retrospectiva 
+
+## ¿Qué salió bien en el Sprint?
+
+## ¿Qué no salió bien en el Sprint?
+
+## ¿Cómo se puede mejorar en el siguiente Sprint?

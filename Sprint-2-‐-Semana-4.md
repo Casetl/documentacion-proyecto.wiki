@@ -16,9 +16,21 @@ Comparación del trabajo planeado contra el trabajo realizado
 ## Code coverage frontend
 ### Pruebas Unitarias
 
+![Unit Test](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/65f3dc32-96a9-4e24-b690-57650fbbb3fb)
+
+
 ### Code coverage 
 
+![Code Coverage](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/c6b6b2e7-4723-448f-87d2-d1e6cca73235)
+
+
 ### Pruebas End to End  
+- Sprint 1
+
+![End to End S1](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/ab5472d2-d240-4206-a91c-f7f9fb28d5d4)
+- Sprint 2
+
+![End to End S2](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/368833b1-6a4d-44d0-ade3-c63658e9fc7c)
 
 ## Code coverage backend
 ### Pruebas unitarias  

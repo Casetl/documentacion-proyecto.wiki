@@ -93,9 +93,11 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 * Commits: 
 
+<img width="1443" alt="Screen Shot 2023-11-05 at 12 12 22 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/0d612f99-c9a0-4728-b271-8db56573ef0b">
 
 * Pull Request:  
 
+<img width="1318" alt="Screen Shot 2023-11-05 at 12 13 06 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/86ad4e3a-7582-4163-a5b2-a6af3649fe3f">
 
 ## Flujo de trabajo y estrategia de versionamiento
 ### Código Backend  
@@ -119,8 +121,11 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 ### Código Mobile
 * Flujo trabajo:  
 
+<img width="936" alt="Screen Shot 2023-11-05 at 12 11 26 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/497ddc9e-6504-45a3-b938-69f0ff279313">
+
 * Versión 2:
 
+<img width="1440" alt="Screen Shot 2023-11-05 at 12 08 16 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/3936ceaa-0472-4ece-9d9d-97b7a8afe525">
 
 ## Ejecución de pruebas
 

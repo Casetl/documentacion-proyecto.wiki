@@ -92,11 +92,11 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 ### Código Mobile
 * Repositorio: https://github.com/TheCodeTeamUni/mobile-proyecto 
 
-* Commits: 
+* Commits: https://github.com/TheCodeTeamUni/mobile-proyecto/commits/main
 
 <img width="1443" alt="Screen Shot 2023-11-05 at 12 12 22 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/0d612f99-c9a0-4728-b271-8db56573ef0b">
 
-* Pull Request:  
+* Pull Request: https://github.com/TheCodeTeamUni/mobile-proyecto/pulls?q=is%3Apr+is%3Aclosed 
 
 <img width="1318" alt="Screen Shot 2023-11-05 at 12 13 06 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/86ad4e3a-7582-4163-a5b2-a6af3649fe3f">
 

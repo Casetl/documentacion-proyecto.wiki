@@ -53,7 +53,7 @@ A continuación se presenta de cobertura de las pruebas en los componentes que a
 
 ## APK Aplicación Mobile  
 
-apk/apk-sprint2/app-debug.apk
+https://github.com/TheCodeTeamUni/documentacion-proyecto/tree/main/apk/apk-sprint2
 
 ## Video de demostración de la aplicación Web y Móvil
 

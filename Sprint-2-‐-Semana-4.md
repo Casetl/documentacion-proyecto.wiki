@@ -14,8 +14,13 @@ Comparación del trabajo planeado contra el trabajo realizado
 <img width="613" alt="Screen Shot 2023-11-04 at 10 58 23 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/5f764aa9-b586-46ee-8169-19228b26ef60">
 
 # Business value chart
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/66a42f3f-cfc0-4ff8-8976-9538596ee2f1)
+
 
 # Release Burndown Chart  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/7491d31b-4b52-4ecb-a732-16f435bd15ba)
+
+
 
 # Code coverage chart
   

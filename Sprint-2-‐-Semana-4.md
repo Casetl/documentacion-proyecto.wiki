@@ -69,7 +69,7 @@ A continuación se presenta de cobertura de las pruebas en los componentes que a
 
 ### Video de entrega sprint 2
 
-> 
+> https://uniandes.voicethread.com/share/25332884/
 
 # Evidencias Devops  
 ## Commits / pullrequest  
@@ -91,8 +91,6 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 * Commits: https://github.com/TheCodeTeamUni/frontend-proyecto/commits/main
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/cf10436f-074f-4aa4-b400-83fec9ad61df)
 
-
-
 * Pull Request: https://github.com/TheCodeTeamUni/frontend-proyecto/pulls?q=is%3Apr+is%3Aclosed
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/fce740cc-e74d-4c75-a81b-e5668e70fe38)
 
@@ -107,7 +105,6 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/591d25f1-c66a-4b83-bd5f-809270762112)
 
-
 ## Flujo de trabajo y estrategia de versionamiento
 ### Código Backend  
 ( Se muestra el componente usuarios, pero para los demás componentes ya se tienen sus debidos tags)
@@ -121,11 +118,8 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 * Flujo trabajo: 
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/d4afaa60-c5be-45df-b934-6a6fdeea8cfa)
  
-
 * Versión 2:
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/4ea3fee7-7496-4633-8d54-0add9ebc9f61)
-
-
 
 ### Código Mobile
 * Flujo trabajo:  
@@ -144,7 +138,6 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 ### Código Frontend  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/131f217d-8c93-4eef-b308-5491b99ec417)
-
 
 # Retrospectiva 
 

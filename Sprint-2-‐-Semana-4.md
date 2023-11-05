@@ -1,6 +1,8 @@
 # Sprint Burndown Chart   
 Comparación del trabajo planeado contra el trabajo realizado  
 
+<img width="1172" alt="Screen Shot 2023-11-04 at 10 49 42 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/8c6a1268-6991-44aa-a7eb-ef60e3f13319">
+
 ## Gráfica de trabajo pendiente en el sprint
 
 ## Informe de trabajo completado 

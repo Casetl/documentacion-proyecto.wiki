@@ -49,7 +49,7 @@ A continuación se presenta de cobertura de las pruebas en los componentes que a
 # Demostración de funcionalidad
 
 ## Url Aplicación Web
-> http://jobs-app-frontends-angular.s3-website-us-east-1.amazonaws.com/landing
+> http://jobs-app-frontends-angular.s3-website-us-east-1.amazonaws.com
 
 ## APK Aplicación Mobile  
 

@@ -63,6 +63,13 @@ A continuación se presenta de cobertura de las pruebas en los componentes que a
 
 ## Video de demostración de la aplicación Web y Móvil
 
+### Video de demostración
+
+> https://uniandes.voicethread.com/share/25332755/
+
+### Video de entrega sprint 2
+
+> 
 
 # Evidencias Devops  
 ## Commits / pullrequest  

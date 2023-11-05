@@ -123,8 +123,34 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 # Retrospectiva 
 
+<img width="1499" alt="Screen Shot 2023-11-04 at 11 56 36 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/f4a5a22f-995d-43e8-9f77-04b36535662c">
+
 ## ¿Qué salió bien en el Sprint?
+
+El sprint ha tenido varios aspectos sumamente positivos, ya que logramos alcanzar con éxito los objetivos establecidos para cada una de las historias de usuario, al mismo tiempo que entregamos un código de alta calidad siguiendo prácticas de desarrollo sólidas. No obstante, deseamos destacar especialmente aquellos elementos que consideramos de mayor relevancia:
+
+Mantuvimos un proceso de despliegue en la nube que nos permite tener a disposición los artefactos del backend sin necesidad de realizar despliegues locales en nuestras máquinas.
+Logramos cumplir con un nivel mínimo de cobertura de código del 80% tanto para los componentes del backend como del frontend.
+Desarrollamos las historias de usuario asignada cumpliendo con el proposito del sprint al 100%
+Nuestro progreso en cada tarea ha estado en línea con nuestras expectativas, lo que se refleja en un gráfico de avance (burndown chart) que se ajusta al plan establecido.
+Mantuvimos una comunicación excelente dentro del equipo, lo que nos permitió ser más organizados al integrar los diferentes componentes de nuestro sistema.
+Las interfaces de usuario de los dos componentes del frontend (Android y Web) son visualmente atractivas y altamente usables para nuestros clientes.
+Implementamos con éxito la automatización de los despliegues de los componentes del backend, lo que nos ha permitido ser más ágiles a la hora de entregar resultados.
+
+Estos logros demuestran el compromiso y la eficiencia de nuestro equipo, y nos brindan una base sólida para futuros éxitos en nuestros proyectos.
 
 ## ¿Qué no salió bien en el Sprint?
 
+Reconocemos que, a pesar de cumplir con la entrega oportuna de todos los elementos y aplicar prácticas de desarrollo excelentes en nuestros componentes, no todo transcurrió sin obstáculos. Nos enfrentamos a diversos desafíos que impactaron negativamente en la velocidad que habíamos inicialmente planificado para el sprint, lo que nos llevó a invertir más tiempo del que habíamos previsto. A continuación, destacamos los obstáculos más significativos que encontramos:
+
+La integración entre nuestro back y fron se complico en un punto, ya que algunas definiciones de estructura no estaban lo suficientemente clara.
+La definición de los elementos de salida del backend no fue lo suficientemente clara, lo que generó inconsistencias al integrarlos con los componentes del frontend y requirió un mayor tiempo de desarrollo.
+La integración con el backend resultó ser un desafío considerable, ya que demandó una curva de aprendizaje empinada para comprender la mejor manera de llevarla a cabo.
+Algunas historias de usuario incluyeron tareas redundantes que se estaban realizando desde otros componentes, lo que resultó en una inversión de tiempo innecesaria.
+Planificamos posiblemente más puntos de capacidad de equipo de los que era realista, lo que nos llevó a invertir más tiempo del que originalmente habíamos estimado.
+
+Reconocemos la necesidad de llevar a cabo reuniones más eficientes, donde todos lleguemos con una comprensión clara de los temas a tratar y los posibles obstáculos que puedan surgir.
+
 ## ¿Cómo se puede mejorar en el siguiente Sprint?
+
+<img width="711" alt="Screen Shot 2023-11-04 at 11 58 30 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/4307cb45-b1e2-4265-84f2-98f3cf4682c6">

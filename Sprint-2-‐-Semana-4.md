@@ -98,7 +98,8 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 * Pull Request: https://github.com/TheCodeTeamUni/mobile-proyecto/pulls?q=is%3Apr+is%3Aclosed 
 
-<img width="1318" alt="Screen Shot 2023-11-05 at 12 13 06 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/86ad4e3a-7582-4163-a5b2-a6af3649fe3f">
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/591d25f1-c66a-4b83-bd5f-809270762112)
+
 
 ## Flujo de trabajo y estrategia de versionamiento
 ### Código Backend  

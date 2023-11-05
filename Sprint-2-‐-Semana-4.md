@@ -11,7 +11,8 @@ Comparación del trabajo planeado contra el trabajo realizado
 
 # Velocity time chart 
 
-<img width="613" alt="Screen Shot 2023-11-04 at 10 58 23 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/5f764aa9-b586-46ee-8169-19228b26ef60">
+<img width="1177" alt="Screen Shot 2023-11-05 at 12 32 02 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/e263c664-bae7-4c5f-a1c2-836430feaffe">
+
 
 # Business value chart
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/66a42f3f-cfc0-4ff8-8976-9538596ee2f1)

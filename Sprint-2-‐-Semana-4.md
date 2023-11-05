@@ -5,6 +5,9 @@ Comparación del trabajo planeado contra el trabajo realizado
 
 ## Gráfica de trabajo pendiente en el sprint
 
+<img width="1174" alt="Screen Shot 2023-11-04 at 10 54 13 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/c7fc2341-1d21-40a1-b55b-761edad78b9a">
+
+
 ## Informe de trabajo completado 
 
 # Velocity time chart 

@@ -10,10 +10,15 @@ Comparación del trabajo planeado contra el trabajo realizado
 # Velocity time chart  
 
 # Prácticas Devops
-Evidencias prácticas Devops 
+Evidencias prácticas Devops  
+Documento con el resumen de las prácticas de CI/CD implementadas:
+[CICD Proyecto.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/13328749/CICD.Proyecto.pdf)
+
 
 ## SprintBacklog  
 Sprintbacklog y asignación de tareas por integrante  
+[Sprint 3 - Desarrollo](https://e-porra-g28.atlassian.net/jira/software/projects/AJ/boards/3)  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/78a73b35-f676-406d-8bbe-4a646b1cf33e)
 
 ## Prácticas de integración continua  
 [URL Repositorios](https://github.com/orgs/TheCodeTeamUni/repositories)  

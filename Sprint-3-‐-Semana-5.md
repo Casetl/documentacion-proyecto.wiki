@@ -17,6 +17,8 @@ Según el gráfico de trabajo pendiente, se han completado 3 historias de usuari
 # Business value chart  
 
 # Velocity time chart  
+<img width="605" alt="Screen Shot 2023-11-12 at 5 05 15 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/ef08134e-192a-4405-8dbb-1780320b2878">
+
 
 # Prácticas Devops
 Evidencias prácticas Devops  

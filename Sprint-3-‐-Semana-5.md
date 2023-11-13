@@ -15,9 +15,12 @@ Según el gráfico de trabajo pendiente, se han completado 3 historias de usuari
 
 # Business value chart  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/6dddaf7e-167e-493b-a53f-d693a3c6fb96)
+De acuerdo con este gráfico hemos conseguido entregar aproximadamente 73% de valor al negocio, consistentes en las funcionalidades que se han desarrollado hasta ahora. Podemos ver que las historias de usuario del sprint 1 y 2 se han completado en su totalidad, lo cual nos permitió llegar a un 58% del valor del negocio, y por cuenta del tercer sprint se ha añadido aproximadamente un 13%.
+
 
 # Velocity time chart  
 <img width="605" alt="Screen Shot 2023-11-12 at 5 05 15 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/ef08134e-192a-4405-8dbb-1780320b2878">
+Con el gráfico podemos ver los puntos planeados y termidados para cadauno de los sprint en las barras, de los cuales vemos que el primer y sengudo sprint se han culminado totalmente y que de los 45 puntos planeados para el tercero, se han completado 11 puntos.
 
 
 # Prácticas Devops
@@ -50,7 +53,7 @@ Sprintbacklog y asignación de tareas por integrante
 
 
 ## Flujo de trabajo y estrategia de versionamiento  
-Vamos a realizar un tag release al finalizar este primer sprint, para dejar la evidencia de finalización.
+Vamos a realizar un tag release al finalizar este tercer sprint, para dejar la evidencia de finalización.
 
 ## Commits y pull request  
 

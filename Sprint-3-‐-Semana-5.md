@@ -14,6 +14,7 @@ El gráfico burndown actual indica que se han completado 3 historias de usuario 
 Según el gráfico de trabajo pendiente, se han completado 3 historias de usuario en un sprint de tres semanas, pero la línea de progreso no alcanza la directriz esperada, esto podría indicar que la velocidad del equipo es menor de lo planificado. En el gráfico de trabajo pendiente, se representa la cantidad restante de trabajo en el eje vertical en función del tiempo en el eje horizontal. La discrepancia entre las historias completadas y la falta de alineación con la directriz sugiere que el equipo no está avanzando al ritmo esperado para completar todo el trabajo planificado en el sprint. Este escenario puede requerir una revisión de la capacidad del equipo, la calidad de las estimaciones y la posible identificación de impedimentos o problemas que están afectando el rendimiento. Es fundamental analizar estos aspectos en detalle para ajustar las expectativas y mejorar la planificación y ejecución en los sprints futuros.  
 
 # Business value chart  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/6dddaf7e-167e-493b-a53f-d693a3c6fb96)
 
 # Velocity time chart  
 <img width="605" alt="Screen Shot 2023-11-12 at 5 05 15 PM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/ef08134e-192a-4405-8dbb-1780320b2878">

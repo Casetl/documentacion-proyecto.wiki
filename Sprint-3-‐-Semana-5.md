@@ -1,5 +1,7 @@
 # Sprint Burndown Chart  
 Comparación del trabajo planeado contra el trabajo realizado
+
+## Informe de trabajo completado  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/df94047d-4d0a-4438-b12f-fb7e097dbd68)
 
 El gráfico burndown actual indica que se han completado 3 historias de usuario en el sprint de tres semanas, pero la línea de progreso no alcanza la directriz esperada,  la causa principal estaría en que la velocidad del equipo  es  menor de lo anticipado, esta información nos permite ajustar expectativas y abordar cualquier factor subyacente que esté afectando la capacidad de entrega del equipo en el sprint actual.
@@ -9,10 +11,7 @@ El gráfico burndown actual indica que se han completado 3 historias de usuario 
 
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/7ef38c98-569f-40a2-a271-7014532cb41d)
 
-Según el gráfico de trabajo pendiente, se han completado 3 historias de usuario en un sprint de tres semanas, pero la línea de progreso no alcanza la directriz esperada, esto podría indicar que la velocidad del equipo es menor de lo planificado. En el gráfico de trabajo pendiente, se representa la cantidad restante de trabajo en el eje vertical en función del tiempo en el eje horizontal. La discrepancia entre las historias completadas y la falta de alineación con la directriz sugiere que el equipo no está avanzando al ritmo esperado para completar todo el trabajo planificado en el sprint. Este escenario puede requerir una revisión de la capacidad del equipo, la calidad de las estimaciones y la posible identificación de impedimentos o problemas que están afectando el rendimiento. Es fundamental analizar estos aspectos en detalle para ajustar las expectativas y mejorar la planificación y ejecución en los sprints futuros.
-
-
-## Informe de trabajo completado  
+Según el gráfico de trabajo pendiente, se han completado 3 historias de usuario en un sprint de tres semanas, pero la línea de progreso no alcanza la directriz esperada, esto podría indicar que la velocidad del equipo es menor de lo planificado. En el gráfico de trabajo pendiente, se representa la cantidad restante de trabajo en el eje vertical en función del tiempo en el eje horizontal. La discrepancia entre las historias completadas y la falta de alineación con la directriz sugiere que el equipo no está avanzando al ritmo esperado para completar todo el trabajo planificado en el sprint. Este escenario puede requerir una revisión de la capacidad del equipo, la calidad de las estimaciones y la posible identificación de impedimentos o problemas que están afectando el rendimiento. Es fundamental analizar estos aspectos en detalle para ajustar las expectativas y mejorar la planificación y ejecución en los sprints futuros.  
 
 # Business value chart  
 

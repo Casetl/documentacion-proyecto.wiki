@@ -16,6 +16,8 @@ Comparación del trabajo planeado contra el trabajo realizado
 
 
 # Velocity time chart  
+![Screen Shot 2023-11-19 at 11 41 15 AM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/9cbcaa60-5896-4567-afe0-df3d5e239af4)
+
 
 # Prácticas Devops
 Evidencias prácticas Devops  

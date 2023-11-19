@@ -4,20 +4,24 @@ Comparación del trabajo planeado contra el trabajo realizado
 ## Informe de trabajo completado  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/0d1590f4-ec8e-47eb-9a2e-583c37e22b31)
 
+El gráfico burndown actual indica que se han completado 10 historias de usuario en el sprint de tres semanas. La línea de progreso está cerca de la directriz esperada, la causa principal estaría en que la velocidad del equipo es un poco menor de lo anticipado. Con esta informacion podemos ver que el equipo está recuperando su velocidad de desarrollo para alinearse con el objetivo y entregar a tiempo las funcionalidades.
 
 
 ## Gráfica de trabajo pendiente en el sprint  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/f7c6e4a1-e1ea-41ed-97e0-559966c36127)
 
+Según el gráfico de trabajo pendiente, se han completado 10 historias de usuario en un sprint de tres semanas, la línea de progreso está cerca de lo esperado, el equipo viene recuperando su ritmo de trabajo y a medida que se resuelven los blockers, se entregan grupos de tareas. Se han entregado 10 historias y hacen falta por entregar 6.
 
 
 # Business value chart  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/6151c343-1571-49e9-bd73-66452b17934a)
 
+De acuerdo con este gráfico hemos conseguido entregar cerca del 90% de valor al negocio, consistentes en las funcionalidades que se han desarrollado hasta ahora. Podemos ver que las historias de usuario del sprint 1 y 2 se han completado en su totalidad, lo cual nos permitió llegar a un 58% del valor del negocio, y por cuenta del tercer sprint se ha añadido aproximadamente un 30%.
 
 # Velocity time chart  
 ![Screen Shot 2023-11-19 at 11 41 15 AM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/9cbcaa60-5896-4567-afe0-df3d5e239af4)
 
+Con el gráfico podemos ver los puntos planeados y termidados para cada uno de los sprint en las barras, de los cuales vemos que el primer y sengudo sprint se han culminado totalmente y que de los 45 puntos planeados para el tercero, se han completado 27 puntos.
 
 # Prácticas Devops
 Evidencias prácticas Devops  

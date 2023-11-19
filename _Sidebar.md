@@ -101,7 +101,7 @@
 * [Video de evidencias](https://uniandes.voicethread.com/share/25388128/) 
 
 ## Sprint 3 - Semana 6 (Avance)
-* [Burndown Chart](print-3-%E2%80%90-Semana-6#sprint-burndown-chart)
+* [Burndown Chart](Sprint-3-%E2%80%90-Semana-6#sprint-burndown-chart)
 * [Velocity time Chart](Sprint-3-%E2%80%90-Semana-6#velocity-time-chart)
 * [Business value Chart](Sprint-3-%E2%80%90-Semana-6#business-value-chart)
 * [Prácticas Devops](Sprint-3-%E2%80%90-Semana-6#pr%C3%A1cticas-devops)

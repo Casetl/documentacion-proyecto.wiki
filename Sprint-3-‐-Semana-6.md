@@ -7,6 +7,8 @@ Comparación del trabajo planeado contra el trabajo realizado
 ## Gráfica de trabajo pendiente en el sprint  
 
 # Business value chart  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/6151c343-1571-49e9-bd73-66452b17934a)
+
 
 # Velocity time chart  
 

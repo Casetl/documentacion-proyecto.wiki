@@ -2,9 +2,14 @@
 Comparación del trabajo planeado contra el trabajo realizado
 
 ## Informe de trabajo completado  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/0d1590f4-ec8e-47eb-9a2e-583c37e22b31)
+
 
 
 ## Gráfica de trabajo pendiente en el sprint  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/f7c6e4a1-e1ea-41ed-97e0-559966c36127)
+
+
 
 # Business value chart  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/6151c343-1571-49e9-bd73-66452b17934a)

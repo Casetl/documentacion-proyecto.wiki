@@ -105,4 +105,4 @@
 * [Velocity time Chart](Sprint-3-%E2%80%90-Semana-6#velocity-time-chart)
 * [Business value Chart](Sprint-3-%E2%80%90-Semana-6#business-value-chart)
 * [Prácticas Devops](Sprint-3-%E2%80%90-Semana-6#pr%C3%A1cticas-devops)
-* [Video de evidencias](#) 
+* [Video de evidencias](https://uniandes.voicethread.com/share/25480013/) 

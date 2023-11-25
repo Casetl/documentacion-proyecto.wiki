@@ -1,0 +1,102 @@
+# Sprint Burndown Chart   
+Comparación del trabajo planeado contra el trabajo realizado  
+
+## Gráfica de trabajo pendiente en el sprint  
+
+## Informe de trabajo completado  
+
+# Velocity time chart  
+
+# Business value chart  
+
+# Release Burndown Chart  
+
+# Code coverage chart
+  
+## Code coverage frontend
+### Pruebas Unitarias
+
+### Code coverage  
+
+### Pruebas End to End
+
+## Code coverage backend
+### Pruebas unitarias  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/5dd8cd21-2e7c-4967-a59e-a6e9ca26edb4)
+
+## Code Coverage  
+A continuación se presenta de cobertura de las pruebas en los componentes que ahora tenemos para el Backend, Users, Aspirant, Projec e Integrator:
+![coverageABC](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/979ec5c8-049b-4631-9bfd-297ddf12e9f0)
+
+
+# Demostración de funcionalidad
+
+## Url Aplicación Web
+> http://jobs-app-frontends-angular.s3-website-us-east-1.amazonaws.com
+
+## APK Aplicación Mobile  
+
+## Video de demostración de la aplicación Web y Móvil
+
+# Evidencias Devops  
+## Commits / pullrequest  
+### Código Backend
+* Repositorios: https://github.com/orgs/TheCodeTeamUni/repositories 
+
+Se presentaran los commits y Pull Request del componente integrador, en los respectivos repositorios, se encuentra los commits y pull request de los demás componentes:
+* Commits: https://github.com/TheCodeTeamUni/backend-inte-proyecto/commits/main  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/779df788-15ef-4175-815d-f5167cc2a114)  
+
+* Pull Request:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/c454c549-56b3-44b5-857c-5ebeb42ec840)  
+
+### Código Frontend
+* Repositorio: https://github.com/TheCodeTeamUni/frontend-proyecto  
+* Commits: 
+* Pull Request: 
+
+### Código Mobile
+* Repositorio: https://github.com/TheCodeTeamUni/mobile-proyecto
+* Commits: 
+* Pull Request:
+
+
+## Flujo de trabajo y estrategia de versionamiento
+### Código Backend  
+( Se muestra el componente integrador, pero para los demás componentes ya se tienen sus debidos tags)  
+* Flujo trabajo: 
+
+* Versión 2:
+
+### Código Frontend
+* Flujo trabajo: 
+
+* Versión 3:
+
+### Código Mobile
+* Flujo trabajo: 
+
+* Versión 3: 
+
+## Ejecución de pruebas
+
+## Ejecución de pruebas automática del código
+### Código Backend  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/3e955937-0819-40b0-a3f3-307d3d5d90e6)
+
+### Código Frontend  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/131f217d-8c93-4eef-b308-5491b99ec417)
+
+# Retrospectiva 
+
+## ¿Qué salió bien en el Sprint?
+
+## ¿Qué no salió bien en el Sprint?
+
+## ¿Cómo se puede mejorar en el siguiente Sprint? 
+
+
+
+
+
+

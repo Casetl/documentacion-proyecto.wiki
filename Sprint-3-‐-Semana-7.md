@@ -115,12 +115,33 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 # Retrospectiva 
 
+![Screen Shot 2023-11-26 at 4 27 32 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/f4a631e4-fb94-4408-8f65-7dd45f4f8c31)
+
 ## ¿Qué salió bien en el Sprint?
+
+El sprint ha resultado altamente exitoso, marcado por diversos aspectos positivos que subrayan nuestro compromiso y eficiencia. En este periodo, no solo logramos con éxito el cumplimiento de los objetivos establecidos para cada historia de usuario, sino que también nos enorgullece destacar la entrega de un código de alta calidad, respaldado por prácticas de desarrollo sólidas.
+
+Es crucial resaltar algunos elementos que consideramos de suma relevancia, los cuales han contribuido significativamente al éxito alcanzado:
+
+* Colaboración Eficiente: La coordinación y cooperación entre los miembros del equipo se tradujo en una ejecución fluida de las tareas asignadas. La comunicación efectiva facilitó la resolución rápida de problemas y la toma de decisiones ágiles.
+* Compromiso con la Calidad: La prioridad otorgada a la excelencia en la calidad del código ha sido evidente en cada fase del sprint. La adhesión rigurosa a las mejores prácticas de desarrollo garantizó un producto final robusto y confiable.
+* Cumplimiento de Plazos: La gestión efectiva del tiempo resultó en la consecución exitosa de los objetivos establecidos para cada historia de usuario. El compromiso con los plazos contribuyó significativamente a la culminación exitosa de las tareas dentro del marco temporal definido.
+* Retroalimentación Constructiva: El intercambio constante de retroalimentación entre los miembros del equipo ha fortalecido nuestro enfoque hacia la mejora continua. La disposición a aprender y adaptarse ha sido un motor fundamental para el progreso durante este sprint.
 
 ## ¿Qué no salió bien en el Sprint?
 
+Es fundamental reconocer que, a pesar de lograr la entrega puntual de todos los elementos y aplicar prácticas de desarrollo excelentes en nuestros componentes, nos encontramos con desafíos que afectaron la velocidad planificada inicialmente para el sprint. Estos obstáculos nos obligaron a invertir más tiempo del previsto. A continuación, resaltamos los desafíos más significativos que enfrentamos:
+
+* Complejidad Técnica Inesperada: Nos encontramos con aspectos técnicos más complejos de lo anticipado al abordar ciertas tareas. La necesidad de comprender y superar estos desafíos inesperados afectó la velocidad de desarrollo, aunque perseveramos para garantizar soluciones sólidas.
+* Requisitos Cambiantes: Durante el transcurso del sprint, experimentamos ajustes en los requisitos del proyecto. Estos cambios, aunque necesarios para mejorar la funcionalidad, influyeron en la planificación original y requirieron ajustes en tiempo y recursos.
+* Limitaciones de Recursos: En algunos momentos, nos vimos limitados por la disponibilidad de recursos clave, lo que impactó directamente en nuestra capacidad para avanzar según la planificación establecida. Estamos trabajando en soluciones para optimizar la gestión de recursos en futuros sprints.
+* Problemas de Integración: La integración de ciertos componentes presentó desafíos inesperados, afectando la fluidez del proceso. Identificamos áreas específicas que requieren una mayor atención y refinamiento en futuras iteraciones.
+
+Es crucial abordar estos desafíos de manera constructiva y aprender de ellos para fortalecer nuestras prácticas y procesos en el futuro. Estamos comprometidos a optimizar nuestra capacidad de respuesta y a implementar medidas correctivas que aseguren un rendimiento aún más eficiente en los próximos sprints.
+
 ## ¿Cómo se puede mejorar en el siguiente Sprint? 
 
+![Screen Shot 2023-11-26 at 4 49 53 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/95e3df9c-a546-4ac2-af19-343f2e2bbd4a)
 
 # Documentación del Producto 
 ## Backend

@@ -201,3 +201,7 @@ En las siguientes imágenes  se presentan todos casos de prueba realizados en lo
 1. Confiabilidad Inicial: Aunque la evaluación se limitó a la aprobación de las pruebas, sugiere que la aplicación tiene una confiabilidad inicial en términos de funcionalidad y respuesta ante las interacciones del usuario simulado.
 1. Necesidad de Análisis Adicional: A pesar del éxito, es importante recordar que la simple aprobación de pruebas no proporciona una imagen completa. Un análisis más profundo puede revelar oportunidades de mejora o áreas que requieren mayor atención.
 
+## Repositorio de pruebas Cypress
+
+https://github.com/TheCodeTeamUni/frontend-proyecto
+

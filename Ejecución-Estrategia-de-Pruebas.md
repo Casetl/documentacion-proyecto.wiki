@@ -193,3 +193,15 @@ En las siguientes imágenes  se presentan todos casos de prueba realizados en lo
 - Sprint 3
 ![S3](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/6899569d-c487-4895-9597-388316c73df3)
 
+## Resultados
+
+Validación de Funcionalidad: La ejecución exitosa de las pruebas end-to-end indica que los flujos principales de la aplicación ABC Jobs funcionan según lo previsto.
+
+Estabilidad Básica: A pesar de centrarse en la aprobación de las pruebas, se puede inferir que la estabilidad de la aplicación es aceptable bajo las condiciones y escenarios probados.
+
+Cobertura de Escenarios Clave: Al superar las pruebas, se sugiere que los escenarios críticos probados están bien configurados y responden de manera adecuada a las acciones simuladas.
+
+Confiabilidad Inicial: Aunque la evaluación se limitó a la aprobación de las pruebas, sugiere que la aplicación tiene una confiabilidad inicial en términos de funcionalidad y respuesta ante las interacciones del usuario simulado.
+
+Necesidad de Análisis Adicional: A pesar del éxito, es importante recordar que la simple aprobación de pruebas no proporciona una imagen completa. Un análisis más profundo puede revelar oportunidades de mejora o áreas que requieren mayor atención.
+

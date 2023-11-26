@@ -1,4 +1,6 @@
-# Informe de Pruebas de Carga y Estrés en ABC Jobs con JMeter
+A continuación se procede a documentar las pruebas de carga y pruebas End to End para la aplicación web y móbil:
+
+# 1. Informe de Pruebas de Carga y Estrés en ABC Jobs con JMeter
 
 ## Introducción
 Este informe documenta las pruebas de carga y estrés realizadas a la aplicación ABC Jobs utilizando la herramienta JMeter. El objetivo principal fue evaluar el rendimiento de la aplicación bajo diferentes condiciones de carga para identificar posibles cuellos de botella, errores o puntos críticos.
@@ -86,4 +88,4 @@ Se realizaron en total 3450 peticiones para los 24 endpoints mencionados, de los
 Para la salida en vivo se esperan tasas inferiores a la carga máxima que se evaluó durante estas pruebas. Sin embargo, es importante monitorear los servicios durante la salida en vivo de la aplicación para validar la cantidad de usuarios que ingresan y hacen peticiones por segundo. 
 
 ---
-Fecha de realización de pruebas: [2023/11/25]
+Fecha de realización de pruebas de carga: [2023/11/25]

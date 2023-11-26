@@ -114,4 +114,19 @@ La implementación de este esquema de pruebas tiene como objetivo principal aseg
 -> Es crucial destacar que, para la definición y estructuración de este esquema de pruebas, se implementó el patrón de diseño POM (Page Object Model). Este patrón, alineado con los principios SOLID, proporciona una arquitectura clara y limpia, promoviendo la máxima reutilización de código posible. La elección del POM no solo optimiza la mantenibilidad del código, sino que también facilita una gestión eficiente de los elementos de la interfaz de usuario. Al adherirse a estos principios de diseño, nuestro esquema de pruebas no solo se beneficia de una estructura sólida y modular, sino que también se alinea con las mejores prácticas de desarrollo, contribuyendo así a la sostenibilidad y calidad a largo plazo de nuestro sistema.
 
 ### Alcance:
+
 El alcance de estas pruebas es abarcar la totalidad de las funcionalidades del sistema mediante la creación de más de 20 escenarios de prueba de tipo E2E. En este enfoque, buscamos validar los comportamientos comunes de un usuario al interactuar con nuestro sistema, lo que comúnmente conocemos como el 'happy path'. Esta estrategia nos proporciona una visión integral de aspectos generales de nuestro producto al evaluar su rendimiento en situaciones típicas. La cobertura exhaustiva de estas pruebas E2E no solo garantiza la estabilidad del sistema, sino que también nos brinda la confianza de que las funcionalidades esenciales operan de manera fluida y conforme a las expectativas del usuario.
+
+### Escenario de Pruebas
+
+1. Escenarios de prueba para modulo de login y creacion de usuarios
+2. Escenarios de prueba que permite la validacion del proceso de perfil de usuario
+3. Escenarios de prueba de registro de información para un candidato.
+4. Escenarios de prueba que permiten la validacion de las opciones del perfil de empresas.
+
+## Resultados
+
+Se confirma que el 100% de los escenarios de prueba resultaron exitosos, cumpliendo con el propósito fundamental de validar el correcto funcionamiento de la aplicación. Este logro no solo asegura la calidad y confiabilidad del producto, sino que también demuestra la eficacia de nuestra estrategia de detección temprana de errores. Gracias a esta validación exhaustiva, pudimos identificar y solucionar cualquier inconveniente de manera oportuna, consolidando así un proceso de desarrollo ágil y orientado a la excelencia.
+
+![Screen Shot 2023-11-26 at 1 44 33 AM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/6571264b-d401-461e-bf66-aabcf31eb41a)
+

@@ -3,12 +3,18 @@ Comparación del trabajo planeado contra el trabajo realizado
 
 ## Gráfica de trabajo pendiente en el sprint  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/fedfcc2b-974b-4fbb-8d41-e5b30e92d987)
+
+El gráfico burndown actual indica que se han completado 16 historias de usuario en el sprint de tres semanas. La línea de progreso ha alcanzado el esperado para la semana, el equipo logró recuperar algunos pequeños retrasos que teníamos. Con esta informacion podemos ver que hemos cumplido con la totalidad del trabajo planeado para el sprint.
  
 ## Informe de trabajo completado  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/f234b116-c865-4324-871b-649818e105f5)
+
+Se ha completado la totalidad del trabajo planeado para el sprint, logramos desatrasar algunos pequeños retrasos que hubo durante el sprint. No ha quedado trabajo pendiente.
   
 # Velocity time chart  
 ![Screen Shot 2023-11-26 at 1 48 58 AM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/3e992a95-05a8-444d-8a27-11662ca1fb24)
+
+Con el gráfico podemos ver las historias planeadas y termidadas para cada uno de los sprint como barras verticaless, de los cuales vemos que el primer y sengundo sprint se han culminado totalmente y que de las 16 historias planeadas para el tercero, se han completado la totalidad..
 
 # Business value chart  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/2a5e744d-0246-475c-b495-81eee43b5062)

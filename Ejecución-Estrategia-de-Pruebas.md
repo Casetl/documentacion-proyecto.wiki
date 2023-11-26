@@ -148,7 +148,7 @@ Se confirma que el 100% de los escenarios de prueba resultaron exitosos, cumplie
 
 1. Confiabilidad del sistema: La ejecución regular de pruebas automatizadas con Appium aumenta la confianza en la estabilidad y confiabilidad del sistema, asegurando que las nuevas implementaciones no afecten negativamente a funcionalidades existentes.
 
-![GitHub-Mark-ea2971cee799](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/d1397c36-9910-44b3-a7c3-bdf3aa91a0ad)
+![GitHub-Mark-ea2971cee799](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/cef4d3f4-0a6c-47cf-bd70-61ee120d738b)
 
 ## Repositorio de pruebas de Appium
 

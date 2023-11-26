@@ -75,7 +75,7 @@ Se realizaron en total 3450 peticiones para los 24 endpoints mencionados, de los
 
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/0f047f66-c784-4263-ad09-6caf45e7e51f)
 
-En vista del análisis anterior podemos considerar que no hubo errores o deterioro en el servicio en la ejecución de prueba para el escenario más extremo.
+**En vista del análisis anterior podemos considerar que no hubo errores o deterioro en el servicio en la ejecución de prueba para el escenario más extremo.**
 
 ### Conclusiones
 - **Escenario 1:** No hubo deterioro en los tiempos de respuesta, errores o deterioro de los servicios de la aplicación

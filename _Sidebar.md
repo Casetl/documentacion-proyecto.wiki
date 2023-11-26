@@ -115,5 +115,6 @@
 * [Code coverage chart](Sprint-3-%E2%80%90-Semana-7#code-coverage-chart)
 * [Demostración funcionalidad](Sprint-3-%E2%80%90-Semana-7#demostraci%C3%B3n-de-funcionalidad)
 * [Prácticas Devops](Sprint-3-%E2%80%90-Semana-7#evidencias-devops)
+* [Pruebas de carga](https://github.com/TheCodeTeamUni/documentacion-proyecto/wiki/Pruebas-de-carga)
 * [Retrospectiva](Sprint-3-%E2%80%90-Semana-7#retrospectiva)
 * [Video Cierre Sprint](#) 

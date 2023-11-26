@@ -158,6 +158,7 @@ https://github.com/TheCodeTeamUni/appium-test-android-application
 En el enlace proporcionado, puedes acceder al repositorio del proyecto que alberga las pruebas desarrolladas en Appium, con Java como lenguaje principal y una estructura basada en el patrón de diseño POM (Page Object Model). Esta configuración no solo utiliza Appium como framework de pruebas, sino que también sigue las mejores prácticas de desarrollo al adoptar el diseño modular y organizado del POM. Explorar el repositorio te brindará una visión detallada de nuestra implementación, destacando nuestra dedicación a la calidad y la eficiencia en las pruebas automatizadas para aplicaciones Android.
 
 
-![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/e5502b28-3502-4ae2-a6ae-2f0eb30e726f)
+
+<img src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/e5502b28-3502-4ae2-a6ae-2f0eb30e726f" alt="Texto alternativo" width="200"/>
 
 # 3. Informe de Pruebas Automatizadas en Cypress.

@@ -2,6 +2,7 @@ A continuación se procede a documentar las pruebas de carga y pruebas End to En
 
 ![jmeter_square-svg](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/f2e1dbd7-df47-4df9-a302-b6fc33a10d49)
 
+
 # 1. Informe de Pruebas de Carga y Estrés en ABC Jobs con JMeter
 
 ## Introducción

@@ -134,7 +134,12 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 ## Mobile
 ### Documento Técnico
+
+https://github.com/TheCodeTeamUni/documentacion-proyecto/blob/main/files/Manual_Tecnico.pdf
+
 ### Manual de Usuario
+
+https://github.com/TheCodeTeamUni/documentacion-proyecto/blob/main/files/Manual_de_usuario.pdf
 
  
 

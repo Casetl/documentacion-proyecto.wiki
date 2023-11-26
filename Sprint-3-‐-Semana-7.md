@@ -52,6 +52,8 @@ A continuación se presenta de cobertura de las pruebas en los componentes que a
 
 ## APK Aplicación Mobile  
 
+[link_apk_file](https://github.com/TheCodeTeamUni/documentacion-proyecto/tree/main/apk/apk-sprint3)
+
 ## Video de demostración de la aplicación Web y Móvil
 
 # Evidencias Devops  

@@ -99,6 +99,8 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 ### Código Mobile
 * Flujo trabajo: 
 
+![Screen Shot 2023-11-26 at 3 56 24 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/79609e50-bf48-48ad-9454-851a082155df)
+
 * Versión 3: 
 
 

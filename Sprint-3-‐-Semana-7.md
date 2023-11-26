@@ -7,6 +7,9 @@ Comparación del trabajo planeado contra el trabajo realizado
 
 # Velocity time chart  
 
+![Screen Shot 2023-11-26 at 1 48 58 AM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/3e992a95-05a8-444d-8a27-11662ca1fb24)
+
+
 # Business value chart  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/2a5e744d-0246-475c-b495-81eee43b5062)
 

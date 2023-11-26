@@ -86,7 +86,7 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 ( Se muestra el componente integrador, pero para los demás componentes ya se tienen sus debidos tags)  
 * Flujo trabajo: 
 
-* Versión 2:
+* Versión 3:
 
 ### Código Frontend
 * Flujo trabajo: https://github.com/TheCodeTeamUni/frontend-proyecto/network
@@ -94,12 +94,13 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 
 * Versión 3: https://github.com/TheCodeTeamUni/frontend-proyecto/releases/tag/v3.0
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/a6b6b079-2342-4868-9b0d-19ce1b54cd9c)
 
 ### Código Mobile
 * Flujo trabajo: 
 
 * Versión 3: 
-![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/a6b6b079-2342-4868-9b0d-19ce1b54cd9c)
+
 
 
 ## Ejecución de pruebas

@@ -23,9 +23,13 @@ El gráfico nos permite ver los puntos de historia de usuario pendientes por cad
 # Code coverage chart
   
 ## Code coverage frontend
+
 ### Pruebas Unitarias
 
+![screencapture-localhost-9876-2023-11-25-21_08_25](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/2063eb16-f8a1-45ac-8fd1-b2a8e1ad9b06)
+
 ### Code coverage  
+![screencapture-file-C-Users-Edwin-OneDrive-Documentos-Proyectos-maestria-Cuarto-Semestre-Proyecto-Final-2-frontend-proyecto-src-coverage-Chrome-119-0-0-0-Windows-10-index-html-2023-11-25-21_12_07](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/61aaa888-4061-4418-9e9c-9747209d1e0f)
 
 ### Pruebas End to End
 

@@ -147,3 +147,9 @@ Se confirma que el 100% de los escenarios de prueba resultaron exitosos, cumplie
 1. Agilidad en el desarrollo: La detección y corrección temprana de errores, junto con la eficiencia de las pruebas automatizadas, contribuyen a un proceso de desarrollo más ágil, permitiendo entregas más rápidas y consistentes.
 
 1. Confiabilidad del sistema: La ejecución regular de pruebas automatizadas con Appium aumenta la confianza en la estabilidad y confiabilidad del sistema, asegurando que las nuevas implementaciones no afecten negativamente a funcionalidades existentes.
+
+### Repositorio de pruebas de Appium
+
+https://github.com/TheCodeTeamUni/appium-test-android-application
+
+En el enlace proporcionado, puedes acceder al repositorio del proyecto que alberga las pruebas desarrolladas en Appium, con Java como lenguaje principal y una estructura basada en el patrón de diseño POM (Page Object Model). Esta configuración no solo utiliza Appium como framework de pruebas, sino que también sigue las mejores prácticas de desarrollo al adoptar el diseño modular y organizado del POM. Explorar el repositorio te brindará una visión detallada de nuestra implementación, destacando nuestra dedicación a la calidad y la eficiencia en las pruebas automatizadas para aplicaciones Android.

@@ -33,6 +33,9 @@ El gráfico nos permite ver los puntos de historia de usuario pendientes por cad
 
 ### Pruebas End to End
 
+![e2e s3](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/6e8c0fb2-116d-49f6-9b9b-820ff3e99414)
+
+
 ## Code coverage backend
 ### Pruebas unitarias  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/5dd8cd21-2e7c-4967-a59e-a6e9ca26edb4)

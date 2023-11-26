@@ -89,3 +89,21 @@ Para la salida en vivo se esperan tasas inferiores a la carga máxima que se eva
 
 ---
 Fecha de realización de pruebas de carga: [2023/11/25]
+
+# 2. Informe de Pruebas Automatizadas en Appium.
+
+## Introducción.
+
+La utilización de pruebas automatizadas mediante la herramienta Appium se convierte en un pilar esencial para la validación temprana de posibles errores dentro de nuestro sistema desarrollado en Android. Este enfoque proactivo nos permite detectar y corregir bugs de manera eficiente, asegurando así la calidad excepcional de nuestros componentes. El desarrollo y ejecución de pruebas automatizadas no solo optimiza la identificación de problemas, sino que también contribuye significativamente a la fiabilidad y robustez de nuestro sistema, garantizando una experiencia fluida para los usuarios finales. La implementación de este modelo de pruebas refleja nuestro compromiso inquebrantable con la excelencia en el desarrollo de software.
+
+### Objetivo
+
+La implementación de este esquema de pruebas tiene como objetivo principal asegurar una experiencia de usuario sobresaliente y facilitar un eficaz manejo de nuestro sistema. Con esta estrategia, buscamos no solo alcanzar, sino superar las expectativas de quienes utilizan nuestro producto, priorizando la calidad y la eficiencia en cada aspecto. Este enfoque riguroso de pruebas no solo fortalece la confiabilidad de nuestro sistema, sino que también respalda nuestro compromiso continuo con la mejora y la satisfacción del usuario.
+
+## Configuración de Pruebas
+
+Para la configuración de nuestro entorno de pruebas, se requirió la instalación del servidor de Appium y una herramienta de inspección que facilita el acceso a los componentes de la interfaz de usuario (UI) de la plataforma.
+
+<img width="865" alt="Screen Shot 2023-11-26 at 1 09 59 AM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/7f76eed3-46d1-4991-8848-78d3bdde7f8c">
+<img width="1101" alt="Screen Shot 2023-11-26 at 1 11 04 AM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/ba147619-d67b-451f-bf7f-1f5f536bdef3">
+

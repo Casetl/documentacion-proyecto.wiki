@@ -68,8 +68,12 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 ### Código Frontend
 * Repositorio: https://github.com/TheCodeTeamUni/frontend-proyecto  
-* Commits: 
-* Pull Request: 
+* Commits: https://github.com/TheCodeTeamUni/frontend-proyecto/commits/v3.0
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/9c113c84-4e03-4243-83f2-40b080058fae)
+
+* Pull Request: https://github.com/TheCodeTeamUni/frontend-proyecto/pulls?q=is%3Apr+author%3A%40me+is%3Aclosed
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/ecd4e6ab-2fa8-4ff9-b0fc-7b7c286887a9)
+
 
 ### Código Mobile
 * Repositorio: https://github.com/TheCodeTeamUni/mobile-proyecto

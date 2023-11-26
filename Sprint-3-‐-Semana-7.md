@@ -104,7 +104,7 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 ![Screen Shot 2023-11-26 at 3 56 24 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/79609e50-bf48-48ad-9454-851a082155df)
 
 * Versión 3:  
-[[link_apk_file](https://github.com/TheCodeTeamUni/documentacion-proyecto/tree/main/apk/apk-sprint3)](https://github.com/TheCodeTeamUni/mobile-proyecto/releases/tag/v3.0)
+https://github.com/TheCodeTeamUni/mobile-proyecto/releases/tag/v3.0
 
 ## Ejecución de pruebas
 

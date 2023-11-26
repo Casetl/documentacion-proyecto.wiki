@@ -103,7 +103,7 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 * Versión 3: 
 
-
+[link_apk_file](https://github.com/TheCodeTeamUni/documentacion-proyecto/tree/main/apk/apk-sprint3)
 
 ## Ejecución de pruebas
 

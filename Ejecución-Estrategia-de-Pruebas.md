@@ -130,3 +130,20 @@ Se confirma que el 100% de los escenarios de prueba resultaron exitosos, cumplie
 
 ![Screen Shot 2023-11-26 at 1 44 33 AM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/6571264b-d401-461e-bf66-aabcf31eb41a)
 
+### Conclusiones
+
+1. Detección temprana de errores: Las pruebas automatizadas con Appium permiten identificar y corregir posibles errores en una fase temprana del desarrollo, evitando que estos se propaguen a etapas más avanzadas del ciclo de vida del software.
+
+1. Mejora en la calidad del software: Al validar de manera automatizada el funcionamiento de la aplicación en diversos escenarios, se garantiza una mayor calidad del software al eliminar o reducir significativamente la posibilidad de defectos y fallos.
+
+1. Eficiencia en el proceso de prueba: La automatización con Appium optimiza el tiempo y los recursos al ejecutar pruebas de manera rápida y repetible. Esto permite una mayor cobertura de pruebas en un tiempo más corto en comparación con pruebas manuales.
+
+1. Reutilización de código: La implementación del patrón de diseño POM (Page Object Model) en Appium fomenta la reutilización de código, lo que conduce a un mantenimiento más sencillo y a una mayor eficiencia en el desarrollo de pruebas.
+
+1. Cobertura exhaustiva: La capacidad de crear múltiples escenarios de prueba, como los E2E mencionados, proporciona una cobertura exhaustiva que valida no solo casos típicos sino también situaciones más complejas, garantizando la robustez del sistema.
+
+1. Experiencia del usuario mejorada: Al asegurar el correcto funcionamiento de la aplicación a través de pruebas automatizadas, se contribuye directamente a proporcionar una experiencia de usuario más fluida y sin interrupciones.
+
+1. Agilidad en el desarrollo: La detección y corrección temprana de errores, junto con la eficiencia de las pruebas automatizadas, contribuyen a un proceso de desarrollo más ágil, permitiendo entregas más rápidas y consistentes.
+
+1. Confiabilidad del sistema: La ejecución regular de pruebas automatizadas con Appium aumenta la confianza en la estabilidad y confiabilidad del sistema, asegurando que las nuevas implementaciones no afecten negativamente a funcionalidades existentes.

@@ -106,8 +106,12 @@ La implementación de este esquema de pruebas tiene como objetivo principal aseg
 
 ## Configuración de Pruebas
 
-Para la configuración de nuestro entorno de pruebas, se requirió la instalación del servidor de Appium y una herramienta de inspección que facilita el acceso a los componentes de la interfaz de usuario (UI) de la plataforma.
+-> Para la configuración de nuestro entorno de pruebas, se requirió la instalación del servidor de Appium y una herramienta de inspección que facilita el acceso a los componentes de la interfaz de usuario (UI) de la plataforma.
 
 <img width="865" alt="Screen Shot 2023-11-26 at 1 09 59 AM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/7f76eed3-46d1-4991-8848-78d3bdde7f8c">
 <img width="1101" alt="Screen Shot 2023-11-26 at 1 11 04 AM" src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/ba147619-d67b-451f-bf7f-1f5f536bdef3">
+
+-> Es crucial destacar que, para la definición y estructuración de este esquema de pruebas, se implementó el patrón de diseño POM (Page Object Model). Este patrón, alineado con los principios SOLID, proporciona una arquitectura clara y limpia, promoviendo la máxima reutilización de código posible. La elección del POM no solo optimiza la mantenibilidad del código, sino que también facilita una gestión eficiente de los elementos de la interfaz de usuario. Al adherirse a estos principios de diseño, nuestro esquema de pruebas no solo se beneficia de una estructura sólida y modular, sino que también se alinea con las mejores prácticas de desarrollo, contribuyendo así a la sostenibilidad y calidad a largo plazo de nuestro sistema.
+
+### Alcance:
 

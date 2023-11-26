@@ -8,8 +8,14 @@ Comparación del trabajo planeado contra el trabajo realizado
 # Velocity time chart  
 
 # Business value chart  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/2a5e744d-0246-475c-b495-81eee43b5062)
+
+De acuerdo con este gráfico hemos conseguido entregar el 100% de valor al negocio, consistentes en las funcionalidades que se han desarrollado en los tres sprints. Podemos ver que las historias de usuario del sprint 1 y 2 se han completado en su totalidad, lo cual nos permitió llegar a un 58% del valor del negocio, y por cuenta del tercer sprint se ha añadido aproximadamente un 42% que permitió alcanzar la totalidad de las funcionalidades solicitadas.
 
 # Release Burndown Chart  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/3b2b917b-7a3b-4def-83f3-6ebb7f4cbb7a)
+
+El gráfico nos permite ver los puntos de historia de usuario pendientes por cada sprint. Podemos ver que para este sprint no quedaron puntos pendientes porque todas las historias fueron desarrolladas, logrando así desarrollar 98 punntos de HU en los 3 sprints y más concretamente 42 puntos de HU en el Sprint 3.
 
 # Code coverage chart
   

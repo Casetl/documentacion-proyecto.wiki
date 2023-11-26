@@ -117,6 +117,8 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 ![Screen Shot 2023-11-26 at 4 27 32 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/f4a631e4-fb94-4408-8f65-7dd45f4f8c31)
 
+[link_retrospectiva](https://miro.com/app/board/uXjVNSw6PGE=/?share_link_id=526970610388)
+
 ## ¿Qué salió bien en el Sprint?
 
 El sprint ha resultado altamente exitoso, marcado por diversos aspectos positivos que subrayan nuestro compromiso y eficiencia. En este periodo, no solo logramos con éxito el cumplimiento de los objetivos establecidos para cada historia de usuario, sino que también nos enorgullece destacar la entrega de un código de alta calidad, respaldado por prácticas de desarrollo sólidas.

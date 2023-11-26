@@ -121,7 +121,17 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 ## ¿Cómo se puede mejorar en el siguiente Sprint? 
 
 
+# Documentación del Producto 
+## Backend
+### Documento Técnico
+## Front
+### Documento Técnico
+### Manual de Usuario
+## Mobile
+### Documento Técnico
+### Manual de Usuario
 
+ 
 
 
 

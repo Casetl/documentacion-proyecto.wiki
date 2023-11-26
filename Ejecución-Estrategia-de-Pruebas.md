@@ -162,3 +162,13 @@ En el enlace proporcionado, puedes acceder al repositorio del proyecto que alber
 <img src="https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/e5502b28-3502-4ae2-a6ae-2f0eb30e726f" alt="Texto alternativo" width="200"/>
 
 # 3. Informe de Pruebas Automatizadas en Cypress.
+
+## Introducción.
+
+Este informe detalla las pruebas de extremo a extremo llevadas a cabo en la aplicación ABC Jobs empleando la herramienta Cypress. El propósito principal fue evaluar el comportamiento integral de la aplicación bajo diversas situaciones y flujos de usuario, con el fin de detectar posibles fallos, vulnerabilidades y áreas críticas de mejora.
+
+Cypress fue la herramienta principal para simular interacciones de usuario reales, ejecutando escenarios completos desde el inicio hasta la finalización de procesos clave.
+
+
+
+

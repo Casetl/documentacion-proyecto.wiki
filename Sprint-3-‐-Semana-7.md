@@ -62,23 +62,22 @@ A continuación se presenta de cobertura de las pruebas en los componentes que a
 Se presentaran los commits y Pull Request del componente integrador, en los respectivos repositorios, se encuentra los commits y pull request de los demás componentes:
 * Commits: https://github.com/TheCodeTeamUni/backend-inte-proyecto/commits/main  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/779df788-15ef-4175-815d-f5167cc2a114)  
-
 * Pull Request:  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/c454c549-56b3-44b5-857c-5ebeb42ec840)  
 
 ### Código Frontend
 * Repositorio: https://github.com/TheCodeTeamUni/frontend-proyecto  
 * Commits: https://github.com/TheCodeTeamUni/frontend-proyecto/commits/v3.0
-![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/9c113c84-4e03-4243-83f2-40b080058fae)
-
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/9c113c84-4e03-4243-83f2-40b080058fae)    
 * Pull Request: https://github.com/TheCodeTeamUni/frontend-proyecto/pulls?q=is%3Apr+author%3A%40me+is%3Aclosed
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/ecd4e6ab-2fa8-4ff9-b0fc-7b7c286887a9)
 
-
 ### Código Mobile
 * Repositorio: https://github.com/TheCodeTeamUni/mobile-proyecto
-* Commits: 
-* Pull Request:
+* Commits: https://github.com/TheCodeTeamUni/mobile-proyecto/commits/main  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/229bfdd8-ad1a-4cf0-9057-508317e9f38e)  
+* Pull Request:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/d5dadf29-0b44-40ec-bfb8-19dfb0cfa71f)
 
 
 ## Flujo de trabajo y estrategia de versionamiento

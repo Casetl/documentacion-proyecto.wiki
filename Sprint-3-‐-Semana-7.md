@@ -126,7 +126,12 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 ### Documento Técnico
 ## Front
 ### Documento Técnico
+[DOCUMENTO TÉCNICO ABC JOBS WEB.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/13467507/DOCUMENTO.TECNICO.ABC.JOBS.WEB.pdf)
+
 ### Manual de Usuario
+[MANUAL DE USUARIO ABC JOBS WEB.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/13467508/MANUAL.DE.USUARIO.ABC.JOBS.WEB.pdf)
+
+
 ## Mobile
 ### Documento Técnico
 ### Manual de Usuario

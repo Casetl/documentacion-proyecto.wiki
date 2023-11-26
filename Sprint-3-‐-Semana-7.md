@@ -2,13 +2,13 @@
 Comparación del trabajo planeado contra el trabajo realizado  
 
 ## Gráfica de trabajo pendiente en el sprint  
-
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/fedfcc2b-974b-4fbb-8d41-e5b30e92d987)
+ 
 ## Informe de trabajo completado  
-
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/f234b116-c865-4324-871b-649818e105f5)
+  
 # Velocity time chart  
-
 ![Screen Shot 2023-11-26 at 1 48 58 AM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/3e992a95-05a8-444d-8a27-11662ca1fb24)
-
 
 # Business value chart  
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/2a5e744d-0246-475c-b495-81eee43b5062)
@@ -84,9 +84,11 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 ## Flujo de trabajo y estrategia de versionamiento
 ### Código Backend  
 ( Se muestra el componente integrador, pero para los demás componentes ya se tienen sus debidos tags)  
-* Flujo trabajo: 
+* Flujo trabajo:  
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/89cf8e0a-8e03-4332-a702-9510dbdc1df7)
 
-* Versión 3:
+* Versión 3: https://github.com/TheCodeTeamUni/backend-inte-proyecto/releases/tag/v2.0
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98713358/7e731370-bac5-4f52-8652-4ae5f3f455c9)
 
 ### Código Frontend
 * Flujo trabajo: https://github.com/TheCodeTeamUni/frontend-proyecto/network
@@ -97,12 +99,10 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 ![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/a6b6b079-2342-4868-9b0d-19ce1b54cd9c)
 
 ### Código Mobile
-* Flujo trabajo: 
-
+* Flujo trabajo:  
 ![Screen Shot 2023-11-26 at 3 56 24 PM](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/79609e50-bf48-48ad-9454-851a082155df)
 
-* Versión 3: 
-
+* Versión 3:  
 [link_apk_file](https://github.com/TheCodeTeamUni/documentacion-proyecto/tree/main/apk/apk-sprint3)
 
 ## Ejecución de pruebas
@@ -125,7 +125,9 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 # Documentación del Producto 
 ## Backend
-### Documento Técnico
+### Documento Técnico  
+[DOCUMENTO TÉCNICO ABC JOBS BACKEND.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/13468095/ManualBack.pdf)
+
 ## Front
 ### Documento Técnico
 [DOCUMENTO TÉCNICO ABC JOBS WEB.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/13467507/DOCUMENTO.TECNICO.ABC.JOBS.WEB.pdf)
@@ -135,13 +137,11 @@ Se presentaran los commits y Pull Request del componente integrador, en los resp
 
 
 ## Mobile
-### Documento Técnico
+### Documento Técnico  
+[DOCUMENTO TÉCNICO ABC JOBS MOBILE.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/blob/main/files/Manual_Tecnico.pdf)
 
-https://github.com/TheCodeTeamUni/documentacion-proyecto/blob/main/files/Manual_Tecnico.pdf
-
-### Manual de Usuario
-
-https://github.com/TheCodeTeamUni/documentacion-proyecto/blob/main/files/Manual_de_usuario.pdf
+### Manual de Usuario  
+[MANUAL DE USUARIO ABC JOBS MOBILE.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/blob/main/files/Manual_de_usuario.pdf)
 
  
 

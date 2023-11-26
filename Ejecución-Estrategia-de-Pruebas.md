@@ -91,7 +91,7 @@ Para la salida en vivo se esperan tasas inferiores a la carga máxima que se eva
 ---
 Fecha de realización de pruebas de carga: [2023/11/25]
 
-![1_jr3t5yR9h8GknkvJDR4izQ](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/217273e5-c6a3-4f04-9abc-23126ac04301)
+![1_jr3t5yR9h8GknkvJDR4izQ](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/31516b37-6265-4689-abe5-af2780189ed4)
 
 # 2. Informe de Pruebas Automatizadas en Appium.
 

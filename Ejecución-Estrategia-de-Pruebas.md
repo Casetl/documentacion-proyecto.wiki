@@ -195,13 +195,9 @@ En las siguientes imágenes  se presentan todos casos de prueba realizados en lo
 
 ## Resultados
 
-Validación de Funcionalidad: La ejecución exitosa de las pruebas end-to-end indica que los flujos principales de la aplicación ABC Jobs funcionan según lo previsto.
-
-Estabilidad Básica: A pesar de centrarse en la aprobación de las pruebas, se puede inferir que la estabilidad de la aplicación es aceptable bajo las condiciones y escenarios probados.
-
-Cobertura de Escenarios Clave: Al superar las pruebas, se sugiere que los escenarios críticos probados están bien configurados y responden de manera adecuada a las acciones simuladas.
-
-Confiabilidad Inicial: Aunque la evaluación se limitó a la aprobación de las pruebas, sugiere que la aplicación tiene una confiabilidad inicial en términos de funcionalidad y respuesta ante las interacciones del usuario simulado.
-
-Necesidad de Análisis Adicional: A pesar del éxito, es importante recordar que la simple aprobación de pruebas no proporciona una imagen completa. Un análisis más profundo puede revelar oportunidades de mejora o áreas que requieren mayor atención.
+1. Validación de Funcionalidad: La ejecución exitosa de las pruebas end-to-end indica que los flujos principales de la aplicación ABC Jobs funcionan según lo previsto.
+1. Estabilidad Básica: A pesar de centrarse en la aprobación de las pruebas, se puede inferir que la estabilidad de la aplicación es aceptable bajo las condiciones y escenarios probados.
+1. Cobertura de Escenarios Clave: Al superar las pruebas, se sugiere que los escenarios críticos probados están bien configurados y responden de manera adecuada a las acciones simuladas.
+1. Confiabilidad Inicial: Aunque la evaluación se limitó a la aprobación de las pruebas, sugiere que la aplicación tiene una confiabilidad inicial en términos de funcionalidad y respuesta ante las interacciones del usuario simulado.
+1. Necesidad de Análisis Adicional: A pesar del éxito, es importante recordar que la simple aprobación de pruebas no proporciona una imagen completa. Un análisis más profundo puede revelar oportunidades de mejora o áreas que requieren mayor atención.
 

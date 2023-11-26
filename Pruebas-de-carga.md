@@ -1,0 +1,89 @@
+# Informe de Pruebas de Carga y Estrés en ABC Jobs con JMeter
+
+## Introducción
+Este informe documenta las pruebas de carga y estrés realizadas a la aplicación ABC Jobs utilizando la herramienta JMeter. El objetivo principal fue evaluar el rendimiento de la aplicación bajo diferentes condiciones de carga para identificar posibles cuellos de botella, errores o puntos críticos.
+
+Se utilizó la herramienta Apache JMeter para simular usuarios virtuales que realizaron acciones típicas dentro de la aplicación, registrando métricas de rendimiento para su posterior análisis.
+
+### Objetivos
+- Evaluar el rendimiento de la aplicación ABC Jobs bajo diferentes niveles de carga debido al uso simultaneo por parte de un gran número de usuarios.
+- Identificar la capacidad de la aplicación para manejar una alta carga de usuarios.
+- Analizar el comportamiento de la aplicación bajo estrés y determinar su estabilidad.
+
+## Configuración de Pruebas
+### Entorno de Pruebas
+- **Nombre de la aplicación:** ABC Jobs
+- **Ambiente:** Producción
+- **Herramienta utilizada:** JMeter
+- **Versión de JMeter:** Apache JMeter 5.6.2
+- **Configuración del entorno de pruebas:** 
+    * Se configuraron 3 Thread Groups para realizar las pruebas a los enpoints de Empresas,  Aspirantes y Generales. En el grupo general se configuraron 200 hilos de ejecución en 40 segundos, en el de Empresas se configuraron 50 hilos de ejecución en 10 segundos y en el de Aspirantes se configuraron 150 hilos de ejecución en 30 segundos. Esto con el fin de simular ambientes de alto estrés para la aplicación.
+    * Se configuraron los componentes Cache Manager en cada uno de los Thread Groups para simular el comportamiento del caché del navegador web durante las pruebas y de esa manera almacenar las respuestas de las solicitudes HTTP para reutilizarlas en solicitudes futuras, imitando así el comportamiento de un navegador que almacena en caché ciertos recursos web.
+    * Se configuraron los componentes Cookie Manager que permiten la gestión automatizada de cookies, incluyendo su almacenamiento, envío y gestión durante las solicitudes HTTP realizadas por JMeter.
+    * Se realizó la carga de 3 archivos planos para detallar los usuarios y contraseñas que se loguearían en cada uno de los hilos de ejecución y a partir de ellos se capturó cada uno de los tokens de los hilos y de esa manera se pudo testear los endpoints que requerían login de parte de los usuarios.
+
+### Alcance:
+Las pruebas abarcaron la ejecución de múltiples escenarios representativos de las interacciones comunes que podrían tener lugar en la aplicación, incluyendo procesos de registro, login, consultas y acciones de usuarios Aspirantes y empresas. Se evaluaron todos los endpoints construidos hasta ahora, cuyos labes se mencionan a continuación:
+
+validate, signup, login, me, save_infopersonal, get_infopersonal, save_workexperience, get_workexperience, save_education, get_education, save_skill, get_skill,  pong, get_all_aspirants,  save_project_company,  get_projects_company, save_aspirant_to_project,  get_project_information,  search_aspirant,  search_aspirants_by_Skill,  save_interview,  get_interview,  get_interviews_company,  get_interviews_aspirant
+
+### Escenario de Pruebas
+Se crearon diferentes escenarios de pruebas para simular condiciones realistas de carga y estrés:
+- **Escenario 1:** Simulación de 50 usuarios accediendo simultáneamente a la página principal.
+- **Escenario 2:** Carga creciente: Aumento de usuarios hasta alcanzar 100 usuarios.
+- **Escenario 3:** Estrés máximo: Generación de carga intensa con 200 usuarios simultáneos.
+
+**Se espera que la aplicación construida no supere los 200 usuarios simultaneos en su primer año de ejecución.**
+
+## Resultados
+### Métricas Evaluadas
+Durante las pruebas, se monitorearon las siguientes métricas:
+- Tiempo de respuesta promedio
+- Tiempo de respuesta máximo
+- Desviación estandar
+- Tasa de errores
+- Uso de recursos del servidor (CPU, memoria, etc.)
+
+### Gráfico de tiempos de respuesta
+La gráfica que se presenta a continuación presenta los tiempos de respuesta de las solicitudes enviadas a cada uno de los endpoints. Se observa que no hay aumentos considerables en los tiempos de respuesta de ninguna de las solicitudes y que sólo algunas de ellas incrementan su tiempo de respuesta a medida que se van enviando más solicitudes. 
+
+El endpoint que más incrementa su tiempo de respuesta es **search_aspirants_by_Skill** con un aumento de más del 70% de incremento en las solicitudes finales. Se considera que está dentro del límite superior aceptable para la mostrar la información al usuario dado que es una búsqueda de aspirantes por habilidades, sin embargo es importante validar e implementar estratégias que permitan mejorar el tiempo de respuesta.
+
+Existen algunas peticiones que mejoran sus tiempos de respuesta debido al suso de los componentes de caché.
+
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/566d19fc-fca8-4ad2-83d0-83ea5cb5aa69)
+
+### Reporte resumen
+El reporte resumen muestra por cada endpoint el número de hilos enviados y se destacan las métricas de tiempo medio de respuesta, máximo tiempo de respuesta y desviación estandar. Se puede observar que el Throughgput es de aproximadamente 5.1 respuestas por segundo para todos los casos.
+
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/1e7bdf14-5583-4f44-839b-c39944e8adb3)
+
+
+### Tasa de errores
+Se adjunta la tabla de estado de cada una de las peticiones realizadas para el tercer escenario: 
+
+Como se muestra en la siguiente figura, los endpoints iniciales presentan un buen comportamiento, sin errores; sin embargo, se presentan advertencias ("Warnings") en dos endpoints **save_aspirant_to_project y **get_interviews_aspirant** que se proceden a analizar:
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/b906ed7e-21c2-46b6-a36b-810e3d4ced03) 
+
+Se realizaron en total 3450 peticiones para los 24 endpoints mencionados, de los cuales  presentaron fallas. Los endpoints que presentaron advertencia son get_interviews_aspirant y save_aspirant_to_project
+
+* Para el endpoint **get_interviews_aspirant** se presentaron 150 advertencias debido a que se recibió un código **404 Not found** y no un código **200 OK** debido a que no se encontró información de entrevistas para los aspirantes. Esto implica que la solicitud se realizó exitosamente y no encontró información, **por lo tanto pueden considerarse como exitosas, y no como error**
+
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/3f1d83b2-30f6-4393-a49d-94953ffee79f)
+
+* Para el endpoint **save_aspirant_to_project ** se presentaron 133 advertencias debido a que se recibió un código **400 Bad request** y no un código **201 Created** debido a que se llegó al número máximo de aspirantes que pueden estar en un proyecto. Esto implica que la solicitud se realizó exitosamente y la falla se debió a una regla de negocio, **por lo tanto pueden considerarse como exitosas, y no como error**
+
+![image](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98669202/0f047f66-c784-4263-ad09-6caf45e7e51f)
+
+En vista del análisis anterior podemos considerar que no hubo errores o deterioro en el servicio en la ejecución de prueba para el escenario más extremo.
+
+### Conclusiones
+- **Escenario 1:** No hubo deterioro en los tiempos de respuesta, errores o deterioro de los servicios de la aplicación
+- **Escenario 2:** No se identificaron retrasos significativos ni errores a medida que se aumentaba la carga de usuarios.
+- **Escenario 3:** El tiempo de respuesta se mantuvo aceptable con 200 usuarios, pero se observaron algunos incrementos en los tiempos de respuesta que aunque no afectan de manera significativa la calidad de los servicios, deben ser controladados ante escenarios de mayor carga en la aplicación. No se presentaron errores de ejecución o deterioro del servicio durante las pruebas.
+
+## Recomendaciones y acciones siguientes
+Para la salida en vivo se esperan tasas inferiores a la carga máxima que se evaluó durante estas pruebas. Sin embargo, es importante monitorear los servicios durante la salida en vivo de la aplicación para validar la cantidad de usuarios que ingresan y hacen peticiones por segundo. 
+
+---
+Fecha de realización de pruebas: [2023/11/25]

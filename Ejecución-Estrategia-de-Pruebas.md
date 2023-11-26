@@ -1,7 +1,5 @@
 A continuación se procede a documentar las pruebas de carga y pruebas End to End para la aplicación web y móbil:
 
-![jmeter_square](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/64a209f6-0244-48f5-9f97-748b27d9debc)
-
 
 # 1. Informe de Pruebas de Carga y Estrés en ABC Jobs con JMeter
 
@@ -93,7 +91,7 @@ Para la salida en vivo se esperan tasas inferiores a la carga máxima que se eva
 ---
 Fecha de realización de pruebas de carga: [2023/11/25]
 
-![1_jr3t5yR9h8GknkvJDR4izQ](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/9f93c875-cf2d-4c10-8f5a-bf4215783793)
+![1_jr3t5yR9h8GknkvJDR4izQ](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98921573/217273e5-c6a3-4f04-9abc-23126ac04301)
 
 # 2. Informe de Pruebas Automatizadas en Appium.
 

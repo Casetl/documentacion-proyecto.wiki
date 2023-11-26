@@ -169,6 +169,27 @@ Este informe detalla las pruebas de extremo a extremo llevadas a cabo en la apli
 
 Cypress fue la herramienta principal para simular interacciones de usuario reales, ejecutando escenarios completos desde el inicio hasta la finalización de procesos clave.
 
+## Objetivo.
 
+El objetivo principal de estas pruebas es garantizar la robustez, estabilidad y funcionalidad completa de la aplicación ABC Jobs mediante la identificación temprana de posibles fallos o deficiencias. Se busca validar la integridad de los flujos de trabajo fundamentales, asegurando que la aplicación responda correctamente a las interacciones de usuario habituales, manteniendo un rendimiento óptimo y una experiencia consistente para el usuario final
 
+## Configuración de Pruebas
+
+La configuración de las pruebas se enriqueció con el uso de Faker para la generación de datos aleatorios, permitiendo la reproducción de escenarios variados y realistas dentro de ABC Jobs. Esto garantizó una cobertura más amplia al abarcar datos diversificados, lo que facilitó la identificación de posibles problemas en diferentes contextos.
+
+Se priorizó la reproducción de los escenarios más importantes de ABC Jobs, abarcando desde las interacciones esenciales del usuario hasta los flujos críticos de la aplicación
+
+### Alcance
+
+El alcance de las pruebas end-to-end con Cypress abarcó múltiples aspectos cruciales de la aplicación ABC Jobs. Se focalizó en la validación exhaustiva de los flujos de trabajo principales, incluyendo el registro de usuarios, la navegación por diferentes secciones, la interacción con formularios y la realización de acciones fundamentales.
+
+### Escenario de Pruebas
+
+En las siguientes imágenes  se presentan todos casos de prueba realizados en los tres sprint buscando con ello cubrir la mayor cantidad de funcionalidades de ABC Jobs
+- Sprint 1
+![S1](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/56071a8f-14b4-43e4-a1b3-675178e0633c)
+- Sprint 2
+![S2](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/d5474df4-9240-4fa0-a704-6c276cca8161)
+- Sprint 3
+![S3](https://github.com/TheCodeTeamUni/documentacion-proyecto/assets/98656871/6899569d-c487-4895-9597-388316c73df3)
 

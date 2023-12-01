@@ -172,7 +172,7 @@ Es crucial abordar estos desafíos de manera constructiva y aprender de ellos pa
 [DOCUMENTO TÉCNICO ABC JOBS MOBILE.pdf](https://uniandes.sharepoint.com/:b:/s/EquipodeestudioMISO/EWaG4VXrK6xAkfvPhRi70c0BUjf80o8EurIFh_bbGBLtbg?e=IMNhSf)
 
 ### Manual de Usuario  
-[MANUAL DE USUARIO ABC JOBS MOBILE.pdf](https://uniandes.sharepoint.com/:b:/s/EquipodeestudioMISO/EWaG4VXrK6xAkfvPhRi70c0BUjf80o8EurIFh_bbGBLtbg?e=hXo74P)
+[MANUAL DE USUARIO ABC JOBS MOBILE.pdf](https://uniandes.sharepoint.com/:b:/s/EquipodeestudioMISO/EZZpFjPeTPtDlk7F8DeNli4BNMf-7iASnFH1lprYGfRV3Q?e=s3v6oM)
 
  
 

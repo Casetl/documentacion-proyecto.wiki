@@ -169,10 +169,10 @@ Es crucial abordar estos desafíos de manera constructiva y aprender de ellos pa
 
 ## Mobile
 ### Documento Técnico  
-[DOCUMENTO TÉCNICO ABC JOBS MOBILE.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/blob/main/files/Manual_Tecnico.pdf)
+[DOCUMENTO TÉCNICO ABC JOBS MOBILE.pdf](https://uniandes.sharepoint.com/:b:/s/EquipodeestudioMISO/EWaG4VXrK6xAkfvPhRi70c0BUjf80o8EurIFh_bbGBLtbg?e=IMNhSf)
 
 ### Manual de Usuario  
-[MANUAL DE USUARIO ABC JOBS MOBILE.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/blob/main/files/Manual_de_usuario.pdf)
+[MANUAL DE USUARIO ABC JOBS MOBILE.pdf](https://uniandes.sharepoint.com/:b:/s/EquipodeestudioMISO/EWaG4VXrK6xAkfvPhRi70c0BUjf80o8EurIFh_bbGBLtbg?e=hXo74P)
 
  
 

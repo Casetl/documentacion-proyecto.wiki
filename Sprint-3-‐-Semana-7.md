@@ -161,7 +161,8 @@ Es crucial abordar estos desafíos de manera constructiva y aprender de ellos pa
 
 ## Front
 ### Documento Técnico
-[DOCUMENTO TÉCNICO ABC JOBS WEB.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/13467507/DOCUMENTO.TECNICO.ABC.JOBS.WEB.pdf)
+[DOCUMENTO TÉCNICO ABC JOBS WEB.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/13537733/DOCUMENTO.TECNICO.ABC.JOBS.WEB.pdf)
+
 
 ### Manual de Usuario
 [MANUAL DE USUARIO ABC JOBS WEB.pdf](https://github.com/TheCodeTeamUni/documentacion-proyecto/files/13467508/MANUAL.DE.USUARIO.ABC.JOBS.WEB.pdf)

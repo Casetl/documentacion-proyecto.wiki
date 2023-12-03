@@ -122,3 +122,4 @@
 
 ## Semana 8
 * [Documentacion del producto](Semana-8-%E2%80%90-Final#documentaci%C3%B3n-del-producto)
+* [Video Cierre Sprint](https://uniandes.voicethread.com/share/25548721/)
